@@ -1,7 +1,7 @@
 {
-  "versionCode": 107,
-  "versionName": "1.9.38",
+  "versionCode": 108,
+  "versionName": "1.9.39",
   "apkUrl": "https://github.com/Tecnibrain/iptv.github.io/releases/latest/download/app-debug.apk",
-  "changelog": "• Se quitó el botón AUDIO / IDIOMA del reproductor. El idioma se sigue cambiando con el engranaje ⚙ o con la tecla de AUDIO del control remoto, y se sigue recordando por canal\n• MENÚ DE AJUSTES RENOVADO: ahora cada opción muestra a la derecha una etiqueta de color con su estado — verde ACTIVADO, gris DESACTIVADO, violeta con el valor (Auto, 50 s, 20 min)\n• Cada opción explica debajo para qué sirve, en una línea\n• Los iconos de cada opción ahora sí se ven (antes estaban en el código pero no se dibujaban)\n• El menú principal indica cuántas opciones tienes activadas en cada sección\n• Todo lo demás sigue igual",
+  "changelog": "• NUEVO: el equipo puede dejar de mostrar el cartel de «nueva versión». Pensado para equipos que usa una persona mayor, que no sabe qué hacer con ese mensaje\n• Con el MODO TV SIMPLE activado, el aviso se calla SOLO — no hay que configurar nada\n• También se puede apagar a mano en cualquier equipo: Ajustes → Avanzado → Avisos de actualización\n• Calla incluso el aviso OBLIGATORIO, que antes no se podía cerrar y dejaba la app bloqueada\n• Para actualizar esos equipos: Ajustes → Avanzado → Buscar actualización de la app (esa búsqueda nunca se calla)\n• Todo lo demás sigue igual",
   "mandatory": false
 }
