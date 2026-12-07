@@ -2,11 +2,11 @@
 #EXTINF:-1 tvg-chno="1" group-title="Entretenimiento" tvg-id="entretenimiento1" tvg-name="A&E HD" tvg-logo="https://raw.githubusercontent.com/Tecnibrain/iptv.github.io/main/LOGOS/001_A&E_HD.png", A&E HD
 http://181.78.8.199:8000/play/a0ct/index.m3u8
 http://181.78.8.199:8000/play/a0al/index.m3u8
-http://170.244.209.30:8000/play/a0gt/index.m3u8
+http://181.78.197.59:8000/play/a06v/index.m3u8
 
 #EXTINF:-1 tvg-chno="2" group-title="Entretenimiento" tvg-id="entretenimiento2" tvg-name="AMC HD" tvg-logo="https://raw.githubusercontent.com/Tecnibrain/iptv.github.io/main/LOGOS/002_AMC_HD.png", AMC HD
 http://191.97.15.251:8000/play/a029/index.m3u8
-http://190.60.55.141:9083/play/a0et/index.m3u8
+http://190.60.41.52:25000/play/a03t/index.m3u8
 http://38.187.22.140:25501/play/a05k/index.m3u8
 
 #EXTINF:-1 tvg-chno="3" group-title="Entretenimiento" tvg-id="entretenimiento3" tvg-name="Film & arts HD" tvg-logo="https://raw.githubusercontent.com/Tecnibrain/iptv.github.io/main/LOGOS/003_Film__arts_HD.png", Film & arts HD
@@ -20,7 +20,7 @@ http://181.78.8.199:8000/play/a0cu/index.m3u8
 http://38.210.105.10:8000/play/a039/index.m3u8
 
 #EXTINF:-1 tvg-chno="5" group-title="Entretenimiento" tvg-id="entretenimiento5" tvg-name="LIFETIME" tvg-logo="https://raw.githubusercontent.com/Tecnibrain/iptv.github.io/main/LOGOS/005_LIFETIME.png", LIFETIME
-http://190.14.238.117:8000/play/a005/index.m3u8
+http://179.1.14.75:14007/play/a03w/index.m3u8
 http://181.78.84.78:8910/play/a07e/index.m3u8?hls
 http://138.59.177.78:9999/play/a09b/index.m3u8
 
@@ -36,7 +36,7 @@ http://179.1.14.75:14007/play/a04w/index.m3u8
 
 #EXTINF:-1 tvg-chno="8" group-title="Cine" tvg-id="cine2" tvg-name="CINEMAX HD" tvg-logo="https://raw.githubusercontent.com/Tecnibrain/iptv.github.io/main/LOGOS/008_CINEMAX_HD.png", CINEMAX HD
 http://190.60.48.151:8010/play/a0bk/index.m3u8
-http://181.78.82.130:8000/play/a0ng/index.m3u8
+http://190.108.91.206:9050/play/a080/index.m3u8
 http://38.210.105.10:8000/play/a0c5/index.m3u8
 
 #EXTINF:-1 tvg-chno="9" group-title="Entretenimiento" tvg-id="entretenimiento6" tvg-name="TLC" tvg-logo="https://raw.githubusercontent.com/Tecnibrain/iptv.github.io/main/LOGOS/009_TLC.png", TLC
@@ -51,7 +51,7 @@ http://181.118.153.15:8000/play/bw97/index.m3u8
 
 #EXTINF:-1 tvg-chno="11" group-title="Infantil" tvg-id="infantil3" tvg-name="DISCOVERY KIDS HD" tvg-logo="https://raw.githubusercontent.com/Tecnibrain/iptv.github.io/main/LOGOS/011_DISCOVERY_KIDS_HD.png", DISCOVERY KIDS HD
 http://181.78.197.59:8000/play/a078/index.m3u8
-http://181.118.153.15:8000/play/to67/index.m3u8?hls
+http://45.68.35.219:7003/play/a00i/index.m3u8
 http://181.78.8.199:8000/play/a0c3/index.m3u8
 
 #EXTINF:-1 tvg-chno="12" group-title="Documentales" tvg-id="documentales1" tvg-name="DISCOVERY THEATER HD" tvg-logo="https://raw.githubusercontent.com/Tecnibrain/iptv.github.io/main/LOGOS/012_DISCOVERY_THEATER_HD.png", DISCOVERY THEATER HD
@@ -71,13 +71,13 @@ http://181.78.84.78:8910/play/a010/index.m3u8?hls
 
 #EXTINF:-1 tvg-chno="15" group-title="Deportes" tvg-id="deportes1" tvg-name="ESPN 2 HD" tvg-logo="https://raw.githubusercontent.com/Tecnibrain/iptv.github.io/main/LOGOS/015_ESPN_2_HD.png", ESPN 2 HD
 http://190.60.48.151:8010/play/ESPN2_TVV/index.m3u8
-http://190.14.238.117:8000/play/a02q/index.m3u8
+http://181.78.5.14:8000/play/a03l/index.m3u8
 http://181.78.8.199:8000/play/a0b2/index.m3u8
 
 #EXTINF:-1 tvg-chno="16" group-title="Deportes" tvg-id="deportes2" tvg-name="ESPN 3 HD" tvg-logo="https://raw.githubusercontent.com/Tecnibrain/iptv.github.io/main/LOGOS/016_ESPN_3_HD.png", ESPN 3 HD
 http://190.60.48.151:8010/play/ESPN3_TVV/index.m3u8
-http://190.128.214.97:64333/play/a01i/index.m3u8
-http://190.60.55.141:9083/play/a0gp/index.m3u8
+http://181.78.8.199:8000/play/a0b3/index.m3u8
+http://181.78.5.14:8000/play/a03m/index.m3u8
 
 #EXTINF:-1 tvg-chno="17" group-title="Deportes" tvg-id="deportes3" tvg-name="ESPN 4 HD" tvg-logo="https://raw.githubusercontent.com/Tecnibrain/iptv.github.io/main/LOGOS/017_ESPN_4_HD.png", ESPN 4 HD
 http://38.87.224.19:2220/play/a02v/index.m3u8
@@ -86,48 +86,47 @@ http://181.78.8.199:8000/play/a0do/index.m3u8
 
 #EXTINF:-1 tvg-chno="18" group-title="Deportes" tvg-id="deportes4" tvg-name="TNT SPORTS HD" tvg-logo="https://raw.githubusercontent.com/Tecnibrain/iptv.github.io/main/LOGOS/018_TNT_SPORTS_HD.png", TNT SPORTS HD
 http://38.210.105.10:8000/play/a0fn/index.m3u8
-http://138.59.227.20:8000/play/a06z/index.m3u8
-http://181.209.105.115:2525/play/tntsports/index.m3u8
+http://45.68.35.219:7003/play/a032/index.m3u8
 
 #EXTINF:-1 tvg-chno="19" group-title="Deportes" tvg-id="deportes5" tvg-name="ESPN HD" tvg-logo="https://raw.githubusercontent.com/Tecnibrain/iptv.github.io/main/LOGOS/019_ESPN_HD.png", ESPN HD
 http://191.97.61.32:8000/play/a0c0/index.m3u8
 http://181.78.21.38:8000/play/a0cp/index.m3u8
-http://181.118.153.15:8000/play/nk34/index.m3u8?hls
+http://181.78.8.199:8000/play/a0b1/index.m3u8
 
 #EXTINF:-1 tvg-chno="20" group-title="Cocina" tvg-id="cocina2" tvg-name="EL GOURMET HD" tvg-logo="https://raw.githubusercontent.com/Tecnibrain/iptv.github.io/main/LOGOS/020_EL_GOURMET_HD.png", EL GOURMET HD
 http://191.97.61.32:8000/play/a05v/index.m3u8
 http://190.60.48.151:8010/play/a03j/index.m3u8
-http://190.60.55.141:9083/play/a0ep/index.m3u8
+http://179.1.14.75:14007/play/a050/index.m3u8
 
 #EXTINF:-1 tvg-chno="21" group-title="Deportes" tvg-id="deportes6" tvg-name="ESPN 7 HD" tvg-logo="https://raw.githubusercontent.com/Tecnibrain/iptv.github.io/main/LOGOS/021_ESPN_7_HD.png", ESPN 7 HD
-http://38.87.224.19:2220/play/a02y/index.m3u8
+http://181.78.84.78:8910/play/a07w/index.m3u8
 http://181.78.8.199:8000/play/a08o/index.m3u8
 http://181.78.8.199:8000/play/a0bx/index.m3u8
 
 #EXTINF:-1 tvg-chno="22" group-title="Cine" tvg-id="cine27" tvg-name="FX HD" tvg-logo="https://raw.githubusercontent.com/Tecnibrain/iptv.github.io/main/LOGOS/022_FX_HD.png", FX HD
-http://181.118.153.15:8000/play/kd90/index.m3u8?hls
+http://138.59.177.78:9999/play/a08k/index.m3u8
 http://181.78.8.199:8000/play/a0ds/index.m3u8
 http://181.78.84.78:8910/play/a0dl/index.m3u8?hls
 
 #EXTINF:-1 tvg-chno="23" group-title="Deportes" tvg-id="deportes7" tvg-name="ESPN 6 HD" tvg-logo="https://raw.githubusercontent.com/Tecnibrain/iptv.github.io/main/LOGOS/023_ESPN_6_HD.png", ESPN 6 HD
-http://190.14.248.42:8000/play/a03d/index.m3u8
-http://38.87.224.19:2220/play/a02x/index.m3u8
 http://181.78.8.199:8000/play/a0bw/index.m3u8
+http://190.60.41.52:25000/play/a01s/index.m3u8
+http://138.59.177.78:9999/play/a07y/index.m3u8
 
 #EXTINF:-1 tvg-chno="24" group-title="Cine" tvg-id="cine3" tvg-name="HBO 2 HD" tvg-logo="https://raw.githubusercontent.com/Tecnibrain/iptv.github.io/main/LOGOS/024_HBO_2_HD.png", HBO 2 HD
-http://200.229.147.210:9999/play/a00z/index.m3u8
+http://45.186.106.194:9999/play/a019/index.m3u8
 http://181.78.197.59:8000/play/a07e/index.m3u8
 http://38.210.105.10:8000/play/a0ha/index.m3u8
 
 #EXTINF:-1 tvg-chno="25" group-title="Cine" tvg-id="cine4" tvg-name="HBO HD" tvg-logo="https://raw.githubusercontent.com/Tecnibrain/iptv.github.io/main/LOGOS/025_HBO_HD.png", HBO HD
-http://191.97.63.182:8888/play/a0c6/index.m3u8
 http://38.224.231.176:8000/play/a02h/index.m3u8
-http://190.234.82.52:8000/play/a0iy/index.m3u8
+http://191.97.62.126:9000/play/a07c/index.m3u8
+http://190.108.91.206:9050/play/a035/index.m3u8
 
 #EXTINF:-1 tvg-chno="26" group-title="Cine" tvg-id="cine5" tvg-name="HBO XTREME HD" tvg-logo="https://raw.githubusercontent.com/Tecnibrain/iptv.github.io/main/LOGOS/026_HBO_XTREME_HD.png", HBO XTREME HD
-http://181.119.210.234:4000/play/a01b/index.m3u8
+http://138.59.177.78:9999/play/a09a/index.m3u8
 http://190.61.101.11:7050/play/a052/index.m3u8
-http://190.61.101.11:7050/play/a052/index.m3u8?hls
+http://38.210.105.10:8000/play/a05t/index.m3u8
 
 #EXTINF:-1 tvg-chno="27" group-title="Musica" tvg-id="Musica2" tvg-name="TRECE" tvg-logo="https://raw.githubusercontent.com/Tecnibrain/iptv.github.io/main/LOGOS/027_TRECE.png", TRECE
 http://190.60.60.114:8000/play/a00y/index.m3u8
@@ -136,7 +135,7 @@ http://200.10.30.241:8000/play/a021/index.m3u8
 
 #EXTINF:-1 tvg-chno="28" group-title="Documentales" tvg-id="documentales2" tvg-name="HISTORY CHANNEL HD" tvg-logo="https://raw.githubusercontent.com/Tecnibrain/iptv.github.io/main/LOGOS/028_HISTORY_CHANNEL_HD.png", HISTORY CHANNEL HD
 http://181.78.84.78:8910/play/a01i/index.m3u8?hls
-http://181.78.8.199:8000/play/a0an/index.m3u8
+http://38.211.118.58:50002/play/a0518/index.m3u8
 http://45.166.93.156:9999/play/a0h8/index.m3u8
 
 #EXTINF:-1 tvg-chno="29" group-title="Documentales" tvg-id="documentales10" tvg-name="DISCOVERY ID HD" tvg-logo="https://raw.githubusercontent.com/Tecnibrain/iptv.github.io/main/LOGOS/029_DiscoveryID_HD.png", DISCOVERY ID HD
@@ -265,9 +264,10 @@ http://190.61.101.11:7050/play/a06o/index.m3u8?hls
 #EXTINF:-1 tvg-chno="54" group-title="Deportes" tvg-id="deportes9" tvg-name="WIN SPORTS HD" tvg-logo="https://raw.githubusercontent.com/Tecnibrain/iptv.github.io/main/LOGOS/054_WIN_SPORTS_HD.png", WIN SPORTS HD
 http://181.118.153.15:8000/play/op88/index.m3u8?hls
 http://181.78.8.199:8000/play/a09s/index.m3u8
+http://181.78.21.171:8000/play/a05q/index.m3u8
 
 #EXTINF:-1 tvg-chno="55" group-title="Deportes" tvg-id="deportes10" tvg-name="WIN SPORTS+ HD" tvg-logo="https://raw.githubusercontent.com/Tecnibrain/iptv.github.io/main/LOGOS/055_WIN_SPORTS_HD_OP1.png", WIN SPORTS+ HD
-http://181.79.87.131:8000/play/a0eu/index.m3u8
+http://181.78.8.199:8000/play/winsport/index.m3u8
 http://186.33.57.100:8000/play/a2la/index.m3u8
 http://38.191.190.2:8000/play/a162/index.m3u8
 
