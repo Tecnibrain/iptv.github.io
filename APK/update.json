@@ -1,7 +1,7 @@
 {
-  "versionCode": 108,
-  "versionName": "1.9.39",
+  "versionCode": 109,
+  "versionName": "1.9.40",
   "apkUrl": "https://github.com/Tecnibrain/iptv.github.io/releases/latest/download/app-debug.apk",
-  "changelog": "• NUEVO: el equipo puede dejar de mostrar el cartel de «nueva versión». Pensado para equipos que usa una persona mayor, que no sabe qué hacer con ese mensaje\n• Con el MODO TV SIMPLE activado, el aviso se calla SOLO — no hay que configurar nada\n• También se puede apagar a mano en cualquier equipo: Ajustes → Avanzado → Avisos de actualización\n• Calla incluso el aviso OBLIGATORIO, que antes no se podía cerrar y dejaba la app bloqueada\n• Para actualizar esos equipos: Ajustes → Avanzado → Buscar actualización de la app (esa búsqueda nunca se calla)\n• Todo lo demás sigue igual",
+  "changelog": "• NUEVO: la RESOLUCIÓN del canal se ve siempre arriba a la derecha, en pequeño y discreto (ej. «1080p · 60»)\n• Antes solo aparecía 4 segundos al abrir el canal y se escondía\n• Sirve para pillar al vuelo un canal «HD» que en realidad esté dando 480p, y los fps explican los tirones\n• No sale en Modo TV simple: ahí la pantalla va limpia a propósito\n• Se mantiene todo lo de 1.9.39 (los avisos de actualización se pueden callar)",
   "mandatory": false
 }
