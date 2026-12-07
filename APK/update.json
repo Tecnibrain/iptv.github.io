@@ -1,7 +1,7 @@
 {
-  "versionCode": 106,
-  "versionName": "1.9.37",
+  "versionCode": 107,
+  "versionName": "1.9.38",
   "apkUrl": "https://github.com/Tecnibrain/iptv.github.io/releases/latest/download/app-debug.apk",
-  "changelog": "• NUEVO: Ajustes → Reproducción → Ajuste de frecuencia (TV). Le pide al televisor la frecuencia que encaja con cada canal (59,94 fps → 59,94 Hz, 25 fps → 50 Hz)\n• Para qué: midiendo la lista, 26 de los 36 canales con audio MP2 son de 59,94 fps. Ese tirón no lo causa el audio MP2, lo causa que 59,94 fps no encaja en un panel de 60 Hz\n• Viene APAGADO: actívalo en la TV y comprueba. En celulares no hace nada\n• Datos técnicos ahora muestra la línea \"Frecuencia\" con los Hz del panel y los fps del canal, para ver si encajan\n• Se mantiene todo lo de 1.9.36 (botón AUDIO / IDIOMA y memoria del idioma por canal)",
-  "mandatory": false
+  "changelog": "• Se quitó el botón AUDIO / IDIOMA del reproductor. El idioma se sigue cambiando con el engranaje ⚙ o con la tecla de AUDIO del control remoto, y se sigue recordando por canal\n• MENÚ DE AJUSTES RENOVADO: ahora cada opción muestra a la derecha una etiqueta de color con su estado — verde ACTIVADO, gris DESACTIVADO, violeta con el valor (Auto, 50 s, 20 min)\n• Cada opción explica debajo para qué sirve, en una línea\n• Los iconos de cada opción ahora sí se ven (antes estaban en el código pero no se dibujaban)\n• El menú principal indica cuántas opciones tienes activadas en cada sección\n• Todo lo demás sigue igual",
+  "mandatory": true
 }
