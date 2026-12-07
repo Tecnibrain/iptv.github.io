@@ -1,7 +1,7 @@
 {
-  "versionCode": 104,
-  "versionName": "1.9.35",
+  "versionCode": 105,
+  "versionName": "1.9.36",
   "apkUrl": "https://github.com/Tecnibrain/iptv.github.io/releases/latest/download/app-debug.apk",
-  "changelog": "• La lista de canales ahora muestra el NÚMERO del canal delante del nombre (ej. \"114 · ADULT SWIM HD\"), para ubicarlo de un vistazo como en una TV\n• Modo TV simple (Ajustes → Interfaz): abre en el último canal visto, se pasan canales como una TV, y con OK o tocando la pantalla se ve la lista para buscar rápido\n• Para salir del modo: mantener pulsado ATRÁS 3 segundos (TV) o el video 3 segundos (celular)\n• Todo lo demás sigue igual",
-  "mandatory": true
+  "changelog": "⚠ VERSION DE PRUEBA (actualizacion OPCIONAL, puedes ignorarla)\n• NUEVO: segundo motor de video libVLC, en Ajustes › Reproduccion › Motor de video\n• Para que sirve: en canales con DOS AUDIOS (ingles/espanol) ahora se puede ELEGIR la pista con el boton 🔊 Audio. Media3/ExoPlayer solo expone el primero\n• Tambien ayuda en canales con TS raro que en Media3 dan error\n• Media3 sigue siendo el motor POR DEFECTO: si no cambias nada, la app se comporta igual que antes\n• Con libVLC se pierden: precarga del canal siguiente, failover proactivo, PIP y Cast\n• El APK pesa mas (116 MB) porque libVLC trae sus propios decodificadores",
+  "mandatory": false
 }
