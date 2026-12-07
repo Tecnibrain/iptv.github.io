@@ -1,7 +1,7 @@
 {
-  "versionCode": 104,
-  "versionName": "1.9.35",
+  "versionCode": 105,
+  "versionName": "1.9.36",
   "apkUrl": "https://github.com/Tecnibrain/iptv.github.io/releases/latest/download/app-debug.apk",
-  "changelog": "• La lista de canales ahora muestra el NÚMERO del canal delante del nombre (ej. \"114 · ADULT SWIM HD\"), para ubicarlo de un vistazo como en una TV\n• Modo TV simple (Ajustes → Interfaz): abre en el último canal visto, se pasan canales como una TV, y con OK o tocando la pantalla se ve la lista para buscar rápido\n• Para salir del modo: mantener pulsado ATRÁS 3 segundos (TV) o el video 3 segundos (celular)\n• Todo lo demás sigue igual",
+  "changelog": "• NUEVO botón AUDIO / IDIOMA en el reproductor: cambia el idioma del canal de un toque. Antes estaba escondido detrás del engranaje\n• También funciona con la tecla de AUDIO del control remoto\n• El idioma que elijas AHORA SE RECUERDA para ese canal: ya no vuelve a inglés al cambiar de canal ni cuando el failover salta de enlace\n• Ajustes → Reproducción → Audios recordados: muestra en cuántos canales tienes idioma guardado y permite borrarlos\n• 32 de los canales de la lista traen doble audio (español/inglés), así que esto aplica a buena parte de la parrilla\n• Todo lo demás sigue igual",
   "mandatory": true
 }
