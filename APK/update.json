@@ -1,7 +1,7 @@
 {
-  "versionCode": 109,
-  "versionName": "1.9.40",
+  "versionCode": 110,
+  "versionName": "1.9.41",
   "apkUrl": "https://github.com/Tecnibrain/iptv.github.io/releases/latest/download/app-debug.apk",
-  "changelog": "• NUEVO: la RESOLUCIÓN del canal se ve siempre arriba a la derecha, en pequeño y discreto (ej. «1080p · 60»)\n• Antes solo aparecía 4 segundos al abrir el canal y se escondía\n• Sirve para pillar al vuelo un canal «HD» que en realidad esté dando 480p, y los fps explican los tirones\n• No sale en Modo TV simple: ahí la pantalla va limpia a propósito\n• Se mantiene todo lo de 1.9.39 (los avisos de actualización se pueden callar)",
+  "changelog": "• La RESOLUCION ahora sale pegada a la esquina superior derecha, bien arriba\n• Antes quedaba demasiado abajo, separada del borde\n• Sigue siendo pequena y discreta (ej. «1080p · 60») y no sale en Modo TV simple\n• Se mantiene todo lo de 1.9.40 y 1.9.39",
   "mandatory": false
 }
