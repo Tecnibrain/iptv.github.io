@@ -1,7 +1,7 @@
 {
-  "versionCode": 110,
-  "versionName": "1.9.41",
+  "versionCode": 111,
+  "versionName": "1.9.42",
   "apkUrl": "https://github.com/Tecnibrain/iptv.github.io/releases/latest/download/app-debug.apk",
-  "changelog": "• La RESOLUCION ahora sale pegada a la esquina superior derecha, bien arriba\n• Antes quedaba demasiado abajo, separada del borde\n• Sigue siendo pequena y discreta (ej. «1080p · 60») y no sale en Modo TV simple\n• Se mantiene todo lo de 1.9.40 y 1.9.39",
+  "changelog": "• Arreglados los TIRONES de imagen en canales que publican poca reserva en vivo\n• La app mide cuanto material publica cada canal y ajusta sola el colchon anti-pausas\n• Antes usaba 10 segundos fijos y se quedaba pegada al borde que caduca: el video daba saltos sin avisar y sin que saltara el respaldo\n• El cuadro de diagnostico (MANTENER PULSADO el video) ahora muestra el offset REAL, la ventana del canal y si hubo que recortar el colchon\n• Se mantiene todo lo de 1.9.41, 1.9.40 y 1.9.39",
   "mandatory": false
 }
