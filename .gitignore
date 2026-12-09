@@ -2,3 +2,8 @@
 # Listas con credenciales de proveedor embebidas en las URLs: NUNCA al repositorio.
 listafull.m3u
 *full.m3u
+
+# El APK NO se versiona: pesa mas de los 100 MB que admite GitHub desde que lleva
+# los dos motores de video, y ademas nadie lo usa desde aqui. La app lo descarga de
+# la release (ver apkUrl en APK/update.json). El binario sigue en disco, sin seguir.
+APK/app-debug.apk
