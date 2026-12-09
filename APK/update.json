@@ -1,7 +1,7 @@
 {
-  "versionCode": 111,
-  "versionName": "1.9.42",
+  "versionCode": 112,
+  "versionName": "1.9.43",
   "apkUrl": "https://github.com/Tecnibrain/iptv.github.io/releases/latest/download/app-debug.apk",
-  "changelog": "• Arreglados los TIRONES de imagen en canales que publican poca reserva en vivo\n• La app mide cuanto material publica cada canal y ajusta sola el colchon anti-pausas\n• Antes usaba 10 segundos fijos y se quedaba pegada al borde que caduca: el video daba saltos sin avisar y sin que saltara el respaldo\n• El cuadro de diagnostico (MANTENER PULSADO el video) ahora muestra el offset REAL, la ventana del canal y si hubo que recortar el colchon\n• Se mantiene todo lo de 1.9.41, 1.9.40 y 1.9.39",
+  "changelog": "• \"Forzar software\" (Ajustes > Reproduccion) ahora SI funciona: antes se guardaba y nunca llegaba al reproductor, asi que hardware y software hacian lo mismo\n• Sirve para canales que la TV pinta a tirones y el celular reproduce bien. Ojo: el software es mas lento, en equipos flojos puede ir PEOR. Reabre el canal para aplicarlo\n• El cuadro de diagnostico (MANTENER PULSADO el video) ya dice los fotogramas perdidos POR MINUTO y si el equipo da abasto o no\n• \"Decodificador de audio\" ya muestra el modo correcto (antes la etiqueta no cambiaba nunca)\n• Se mantiene todo lo de 1.9.42",
   "mandatory": false
 }
