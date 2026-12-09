@@ -1,7 +1,7 @@
 {
-  "versionCode": 116,
-  "versionName": "1.9.47",
+  "versionCode": 117,
+  "versionName": "1.9.48",
   "apkUrl": "https://github.com/Tecnibrain/iptv.github.io/releases/latest/download/app-debug.apk",
-  "changelog": "• VLC pasa a ser el UNICO reproductor: ya no hay que activarlo ni elegir motor.\n  Desentrelaza los canales 1080i y reproduce los que antes se veian a tirones\n• Vuelve el indicador de resolucion (1080p, 720p...) en la esquina superior derecha,\n  ahora tambien con VLC\n• Se quita el ajuste \"Motor de video\" de Ajustes > Reproduccion, que ya no hace falta\n• Recuerda: con VLC el cambio de canal ya no es instantaneo, porque la precarga era\n  del motor anterior",
+  "changelog": "• ARREGLADOS los gestos del celular: volvieron subir/bajar VOLUMEN (deslizando en la\n  mitad derecha) y BRILLO (mitad izquierda), y el toque para mostrar los controles.\n  Se habian perdido al pasar a VLC\n• Panel de volumen/brillo nuevo: icono, porcentaje grande y barra fina, en vez del\n  cuadro de bloques de antes. Morado para el volumen, ambar para el brillo",
   "mandatory": false
 }
