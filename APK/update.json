@@ -1,7 +1,7 @@
 {
-  "versionCode": 114,
-  "versionName": "1.9.45",
+  "versionCode": 115,
+  "versionName": "1.9.46",
   "apkUrl": "https://github.com/Tecnibrain/iptv.github.io/releases/latest/download/app-debug.apk",
-  "changelog": "• NUEVO motor de video VLC, en Ajustes > Reproduccion > Motor de video\n• VLC DESENTRELAZA (los canales 1080i se ven limpios en los movimientos) y reproduce los canales que el otro motor pinta a tirones\n• Viene APAGADO: hay que activarlo a mano y volver a entrar al canal\n• Ojo: con VLC se pierde el cambio instantaneo de canal y gasta mas. Si en tu equipo se ve peor o no sale imagen, vuelve a Media3 en el mismo sitio\n• Por eso la app pesa mas: trae los dos motores\n• Se mantiene todo lo de 1.9.44",
+  "changelog": "• ARREGLADO el motor VLC: en 1.9.45 no reproducia nada (\"Sin senal\"). Una opcion de\n  red que no valia para este tipo de canales hacia que VLC pidiera la lista una y otra\n  vez sin llegar a bajar el video. Probado y verificado en un televisor de verdad\n• Tambien se corrigio un vigilante interno que cortaba el canal a los pocos segundos\n• Recuerda: el motor VLC se activa en Ajustes > Reproduccion > Motor de video, y hay\n  que volver a entrar al canal. Viene apagado\n• VLC desentrelaza los canales 1080i y reproduce los que el otro motor pinta a tirones;\n  a cambio pierde el cambio instantaneo de canal y gasta mas",
   "mandatory": false
 }
