@@ -1,7 +1,7 @@
 {
-  "versionCode": 115,
-  "versionName": "1.9.46",
+  "versionCode": 116,
+  "versionName": "1.9.47",
   "apkUrl": "https://github.com/Tecnibrain/iptv.github.io/releases/latest/download/app-debug.apk",
-  "changelog": "• ARREGLADO el motor VLC: en 1.9.45 no reproducia nada (\"Sin senal\"). Una opcion de\n  red que no valia para este tipo de canales hacia que VLC pidiera la lista una y otra\n  vez sin llegar a bajar el video. Probado y verificado en un televisor de verdad\n• Tambien se corrigio un vigilante interno que cortaba el canal a los pocos segundos\n• Recuerda: el motor VLC se activa en Ajustes > Reproduccion > Motor de video, y hay\n  que volver a entrar al canal. Viene apagado\n• VLC desentrelaza los canales 1080i y reproduce los que el otro motor pinta a tirones;\n  a cambio pierde el cambio instantaneo de canal y gasta mas",
+  "changelog": "• VLC pasa a ser el UNICO reproductor: ya no hay que activarlo ni elegir motor.\n  Desentrelaza los canales 1080i y reproduce los que antes se veian a tirones\n• Vuelve el indicador de resolucion (1080p, 720p...) en la esquina superior derecha,\n  ahora tambien con VLC\n• Se quita el ajuste \"Motor de video\" de Ajustes > Reproduccion, que ya no hace falta\n• Recuerda: con VLC el cambio de canal ya no es instantaneo, porque la precarga era\n  del motor anterior",
   "mandatory": false
 }
