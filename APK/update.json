@@ -1,7 +1,7 @@
 {
-  "versionCode": 119,
-  "versionName": "1.9.50",
+  "versionCode": 120,
+  "versionName": "1.9.51",
   "apkUrl": "https://github.com/Tecnibrain/iptv.github.io/releases/latest/download/app-debug.apk",
-  "changelog": "• Menu de audio rehecho: ahora es un panel oscuro con la informacion del canal,\n  en vez del cuadro azul del sistema con \"Track 1\" en ingles\n• Muestra resolucion, codec, decodificador en uso, velocidad real de la emision,\n  memoria, enlace actual y fotogramas perdidos\n• SELECTOR DE CALIDAD en los canales que emiten en varias: elige una fija o deja\n  la automatica. En los que emiten en una sola, lo dice en vez de ofrecer opciones\n• Se abre con la tecla de audio del mando o desde el boton de ajustes del reproductor",
+  "changelog": "• Arreglado el menu de audio en canales con varias pistas: al bajar con el mando el\n  panel no se desplazaba y lo que quedaba fuera de pantalla no se veia nunca\n• Ahora se ve con claridad donde esta el foco: recuadro blanco en la pista o el dato\n  sobre el que estas",
   "mandatory": false
 }
