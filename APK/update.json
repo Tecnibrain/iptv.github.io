@@ -1,7 +1,7 @@
 {
-  "versionCode": 117,
-  "versionName": "1.9.48",
+  "versionCode": 118,
+  "versionName": "1.9.49",
   "apkUrl": "https://github.com/Tecnibrain/iptv.github.io/releases/latest/download/app-debug.apk",
-  "changelog": "• ARREGLADOS los gestos del celular: volvieron subir/bajar VOLUMEN (deslizando en la\n  mitad derecha) y BRILLO (mitad izquierda), y el toque para mostrar los controles.\n  Se habian perdido al pasar a VLC\n• Panel de volumen/brillo nuevo: icono, porcentaje grande y barra fina, en vez del\n  cuadro de bloques de antes. Morado para el volumen, ambar para el brillo",
+  "changelog": "• Canales que SUENAN pero se quedan con la imagen congelada: la app lo detecta y\n  reintenta sola ese canal con el decodificador por software, que si los saca.\n  Queda recordado, asi que la proxima vez abre bien desde el principio\n• Si ni por software hay imagen, pasa al siguiente enlace del canal en vez de\n  quedarse parado indefinidamente\n• Las emisoras de solo audio no se ven afectadas",
   "mandatory": false
 }
