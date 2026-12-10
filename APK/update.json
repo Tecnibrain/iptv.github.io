@@ -1,7 +1,7 @@
 {
-  "versionCode": 118,
-  "versionName": "1.9.49",
+  "versionCode": 119,
+  "versionName": "1.9.50",
   "apkUrl": "https://github.com/Tecnibrain/iptv.github.io/releases/latest/download/app-debug.apk",
-  "changelog": "• Canales que SUENAN pero se quedan con la imagen congelada: la app lo detecta y\n  reintenta sola ese canal con el decodificador por software, que si los saca.\n  Queda recordado, asi que la proxima vez abre bien desde el principio\n• Si ni por software hay imagen, pasa al siguiente enlace del canal en vez de\n  quedarse parado indefinidamente\n• Las emisoras de solo audio no se ven afectadas",
+  "changelog": "• Menu de audio rehecho: ahora es un panel oscuro con la informacion del canal,\n  en vez del cuadro azul del sistema con \"Track 1\" en ingles\n• Muestra resolucion, codec, decodificador en uso, velocidad real de la emision,\n  memoria, enlace actual y fotogramas perdidos\n• SELECTOR DE CALIDAD en los canales que emiten en varias: elige una fija o deja\n  la automatica. En los que emiten en una sola, lo dice en vez de ofrecer opciones\n• Se abre con la tecla de audio del mando o desde el boton de ajustes del reproductor",
   "mandatory": false
 }
