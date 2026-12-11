@@ -1,7 +1,7 @@
 {
-  "versionCode": 128,
-  "versionName": "1.9.59",
+  "versionCode": 129,
+  "versionName": "1.9.60",
   "apkUrl": "https://github.com/Tecnibrain/iptv.github.io/releases/latest/download/app-debug.apk",
-  "changelog": "• La calidad del panel ya concuerda con la de la esquina\n• Al cambiar de enlace, los datos del canal se refrescan solos",
+  "changelog": "• El panel de informacion ya muestra arriba en que enlace estas (Enlace 2/3)\n• Antes ese dato quedaba fuera de pantalla y parecia que nada cambiaba al saltar de enlace",
   "mandatory": false
 }
