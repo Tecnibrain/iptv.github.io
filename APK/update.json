@@ -1,7 +1,7 @@
 {
-  "versionCode": 131,
-  "versionName": "1.9.62",
+  "versionCode": 132,
+  "versionName": "1.9.63",
   "apkUrl": "https://github.com/Tecnibrain/iptv.github.io/releases/latest/download/app-debug.apk",
-  "changelog": "• Arreglada la resolucion de verdad: cada canal muestra la suya (A&E 1080p, CINEMAX 480p)\n• La causa era la salida de video que elegia VLC, que nunca informa del tamano",
+  "changelog": "• Las pistas de audio ya dicen el idioma (Español, Inglés...) en los canales que antes mostraban 'Pista 1', 'Pista 2'\n• Los nombres de idioma ahora llevan tilde",
   "mandatory": false
 }
