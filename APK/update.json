@@ -1,7 +1,7 @@
 {
-  "versionCode": 124,
-  "versionName": "1.9.55",
+  "versionCode": 125,
+  "versionName": "1.9.56",
   "apkUrl": "https://github.com/Tecnibrain/iptv.github.io/releases/latest/download/app-debug.apk",
-  "changelog": "• Inicio con cuadricula 2x2: Favoritos, Multi-vista, Historial y Actualizar\n• Historial nuevo: los ultimos 40 canales vistos, tambien como categoria en el listado\n• El logo vuelve a la izquierda, junto al nombre IPTVCAT, en inicio y en el listado",
+  "changelog": "• Se quita el Historial: la cuarta ficha de inicio vuelve a ser Ajustes\n• El rotulo de la barra imita al logo: IPTV en blanco y CAT en degradado violeta-azul",
   "mandatory": false
 }
