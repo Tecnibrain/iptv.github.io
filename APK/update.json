@@ -1,7 +1,7 @@
 {
-  "versionCode": 122,
-  "versionName": "1.9.53",
+  "versionCode": 123,
+  "versionName": "1.9.54",
   "apkUrl": "https://github.com/Tecnibrain/iptv.github.io/releases/latest/download/app-debug.apk",
-  "changelog": "• Rediseno visual completo: negro con violeta y azul electrico, tarjetas redondeadas\n  y borde que brilla en lo que esta enfocado\n• Rejilla de canales con insignia HD, corazon de favorito y barras de senal\n• Categorias con iconos propios e insignia EN VIVO en la previsualizacion\n• Con mando: los ajustes marcan la fila enfocada y los dialogos ya muestran que boton\n  se va a pulsar",
+  "changelog": "• Pantalla de inicio rediseñada: barra oscura con el logo arriba a la derecha,\n  panel grande en violeta profundo y fichas en violeta, azul electrico y cian\n• Vuelven los puntitos en las tarjetas de canal (en lugar de las barras)\n• Logo arriba a la derecha tambien en el listado de canales",
   "mandatory": false
 }
