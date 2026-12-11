@@ -1,7 +1,7 @@
 {
-  "versionCode": 121,
-  "versionName": "1.9.52",
+  "versionCode": 122,
+  "versionName": "1.9.53",
   "apkUrl": "https://github.com/Tecnibrain/iptv.github.io/releases/latest/download/app-debug.apk",
-  "changelog": "• La app ya no se queda pegada cuando un enlace se cae: el cambio al siguiente enlace\n  es inmediato\n• La previsualizacion del listado ya no se queda con la imagen congelada del canal\n  anterior: prueba los enlaces de respaldo y, si ninguno responde, muestra el logo",
+  "changelog": "• Rediseno visual completo: negro con violeta y azul electrico, tarjetas redondeadas\n  y borde que brilla en lo que esta enfocado\n• Rejilla de canales con insignia HD, corazon de favorito y barras de senal\n• Categorias con iconos propios e insignia EN VIVO en la previsualizacion\n• Con mando: los ajustes marcan la fila enfocada y los dialogos ya muestran que boton\n  se va a pulsar",
   "mandatory": false
 }
