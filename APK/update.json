@@ -1,7 +1,7 @@
 {
-  "versionCode": 129,
-  "versionName": "1.9.60",
+  "versionCode": 130,
+  "versionName": "1.9.61",
   "apkUrl": "https://github.com/Tecnibrain/iptv.github.io/releases/latest/download/app-debug.apk",
-  "changelog": "• El panel de informacion ya muestra arriba en que enlace estas (Enlace 2/3)\n• Antes ese dato quedaba fuera de pantalla y parecia que nada cambiaba al saltar de enlace",
+  "changelog": "• Arreglada la resolucion: antes media el tamano de la pantalla y por eso TODOS los canales decian lo mismo (1080p)\n• Ahora solo se muestra la resolucion cuando se conoce de verdad; si no, no se muestra",
   "mandatory": false
 }
