@@ -1,7 +1,7 @@
 {
-  "versionCode": 127,
-  "versionName": "1.9.58",
+  "versionCode": 128,
+  "versionName": "1.9.59",
   "apkUrl": "https://github.com/Tecnibrain/iptv.github.io/releases/latest/download/app-debug.apk",
-  "changelog": "• Multi-vista: eliges cuantos canales ver a la vez (2, 3 o 4) con el boton de arriba\n• Con 2 quedan dos cuadros, con 3 dos arriba y uno abajo, con 4 la cuadricula completa\n• Los canales que dejan de verse se sueltan y no siguen consumiendo datos",
+  "changelog": "• La calidad del panel ya concuerda con la de la esquina\n• Al cambiar de enlace, los datos del canal se refrescan solos",
   "mandatory": false
 }
