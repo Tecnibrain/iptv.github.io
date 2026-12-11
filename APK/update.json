@@ -1,7 +1,7 @@
 {
-  "versionCode": 130,
-  "versionName": "1.9.61",
+  "versionCode": 131,
+  "versionName": "1.9.62",
   "apkUrl": "https://github.com/Tecnibrain/iptv.github.io/releases/latest/download/app-debug.apk",
-  "changelog": "• Arreglada la resolucion: antes media el tamano de la pantalla y por eso TODOS los canales decian lo mismo (1080p)\n• Ahora solo se muestra la resolucion cuando se conoce de verdad; si no, no se muestra",
+  "changelog": "• Arreglada la resolucion de verdad: cada canal muestra la suya (A&E 1080p, CINEMAX 480p)\n• La causa era la salida de video que elegia VLC, que nunca informa del tamano",
   "mandatory": false
 }
