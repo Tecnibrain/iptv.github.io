@@ -1,7 +1,7 @@
 {
-  "versionCode": 120,
-  "versionName": "1.9.51",
+  "versionCode": 121,
+  "versionName": "1.9.52",
   "apkUrl": "https://github.com/Tecnibrain/iptv.github.io/releases/latest/download/app-debug.apk",
-  "changelog": "• Arreglado el menu de audio en canales con varias pistas: al bajar con el mando el\n  panel no se desplazaba y lo que quedaba fuera de pantalla no se veia nunca\n• Ahora se ve con claridad donde esta el foco: recuadro blanco en la pista o el dato\n  sobre el que estas",
+  "changelog": "• La app ya no se queda pegada cuando un enlace se cae: el cambio al siguiente enlace\n  es inmediato\n• La previsualizacion del listado ya no se queda con la imagen congelada del canal\n  anterior: prueba los enlaces de respaldo y, si ninguno responde, muestra el logo",
   "mandatory": false
 }
