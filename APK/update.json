@@ -1,7 +1,7 @@
 {
-  "versionCode": 144,
-  "versionName": "1.9.75",
+  "versionCode": 145,
+  "versionName": "1.9.76",
   "apkUrl": "https://github.com/Tecnibrain/iptv.github.io/releases/latest/download/app-debug.apk",
-  "changelog": "🗓️ En la lista de canales, debajo del preview ahora sale qué está puesto y qué sigue, en vez de la categoría y el número de enlaces.\n📡 La guía se comprueba al abrir la app: si hay una nueva, se baja en el momento. Antes había que esperar hasta ocho horas.\n➕ Siete canales más con guía: Win Sports, Win Sports+, Discovery H&H, Food Network, Love Nature, TELEVID y Adult Swim.",
+  "changelog": "🔄 El botón Actualizar del inicio ahora también baja la guía de programación, además de la lista de canales.\n🗓️ Debajo del preview sale qué está puesto y qué sigue, en vez de la categoría y los enlaces.\n➕ Con guía: TNT, Star Channel, Warner, HBO Plus, Win Sports, Win Sports+, AMC, NAT GEO, Sony, Studio Universal, Universal, Discovery H&H, Food Network, Love Nature, TELEVID, Adult Swim y Golf Channel.",
   "mandatory": false
 }
