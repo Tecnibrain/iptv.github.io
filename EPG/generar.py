@@ -89,10 +89,21 @@ def filas(pagina, dia):
         if fin <= ini:
             fin += timedelta(days=1)
         titulo = html.unescape(tit[0]).strip()
-        # gatotv rellena los huecos con esto; es ruido, no programacion
-        if titulo and titulo.lower() not in ("canal no disponible", "no disponible", "sin informacion"):
+        if titulo and not relleno(titulo):
             out.append((ini, fin, titulo))
     return out
+
+
+def relleno(titulo):
+    """Los huecos que gatotv rellena con un aviso, que no son programacion.
+
+    Hay varias formas: "Canal no disponible", "Programacion no disponible",
+    "Sin informacion". Se mira por dentro y no por igualdad exacta, que es
+    como se colo "Programacion no disponible" en Golf Channel.
+    """
+    t = titulo.lower()
+    return ("no disponible" in t or "sin informacion" in t
+            or "sin informaci" in t or t == "programacion")
 
 
 def marca(d):
