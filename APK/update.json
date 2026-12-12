@@ -1,7 +1,7 @@
 {
-  "versionCode": 133,
-  "versionName": "1.9.64",
+  "versionCode": 134,
+  "versionName": "1.9.65",
   "apkUrl": "https://github.com/Tecnibrain/iptv.github.io/releases/latest/download/app-debug.apk",
-  "changelog": "• Vuelve el numero de version en la pantalla principal, junto al lema de la cabecera",
+  "changelog": "• Guia de programacion: ve que estan dando ahora en cada canal, en la rejilla y en el panel del reproductor\n• 93 de los 137 canales traen guia; los demas no la tienen en la fuente",
   "mandatory": false
 }
