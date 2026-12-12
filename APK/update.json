@@ -1,7 +1,7 @@
 {
-  "versionCode": 134,
-  "versionName": "1.9.65",
+  "versionCode": 135,
+  "versionName": "1.9.66",
   "apkUrl": "https://github.com/Tecnibrain/iptv.github.io/releases/latest/download/app-debug.apk",
-  "changelog": "• Guia de programacion: ve que estan dando ahora en cada canal, en la rejilla y en el panel del reproductor\n• 93 de los 137 canales traen guia; los demas no la tienen en la fuente",
+  "changelog": "• Ya se ve donde esta el foco en la pantalla principal: la tarjeta seleccionada lleva anillo violeta\n• La programacion aparece sobre el video, debajo del nombre del canal, sin abrir ningun panel\n• En los controles, cuanto le queda al programa y cual sigue",
   "mandatory": false
 }
