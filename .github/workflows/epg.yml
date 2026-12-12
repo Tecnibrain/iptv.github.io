@@ -27,6 +27,9 @@ jobs:
         with:
           python-version: '3.12'
 
+      - name: Que entrega gatotv a este ejecutor
+        run: python -u EPG/diag.py
+
       - name: Generar la guia
         run: python -u EPG/generar.py 3
 
