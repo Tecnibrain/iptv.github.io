@@ -9,17 +9,15 @@ Dos fuentes, segun lo que diga el atributo site de cada canal en canales.xml:
                  JSON con marcas de tiempo Unix, asi que no hay zona que
                  adivinar ni pagina que raspar.
 
-Las horas se escriben en -05:00 y punto. La pagina trae un `utcOffset` en el
-reloj de la cabecera y se intento usarlo, pensando que decia en que zona venia
-la parrilla; fue un error. Pedida tres veces seguidas la misma pagina del mismo
-canal, el offset sale unas veces -5 y otras -6 con la parrilla identica: es
-ruido del servidor que responde. Al aplicarlo, HBO Xtreme y Space quedaron una
-hora adelantados y el televisor no les encontraba programa.
+gatotv entrega la parrilla en la zona horaria de la IP que pide. Desde Colombia
+sale en -05:00; desde un ejecutor de GitHub que caiga en la costa oeste sale en
+-08:00, con todo corrido tres horas. Se vio en vivo: Noticias Caracol a las
+09:30 en vez de las 12:30.
 
-Que la parrilla es siempre la misma se comprobo pidiendo la misma pagina desde
-Colombia y desde fuera: las filas coinciden una por una. Aun asi, una vez un
-ejecutor la entrego corrida tres horas, y para eso esta comprobar.py, que mira
-los noticieros antes de publicar.
+Por suerte la pagina dice en que zona esta: el reloj de arriba lleva un
+`utcOffset: -5` que el servidor escribe segun esa misma geolocalizacion. Se lee
+de cada pagina y se escribe tal cual en el XMLTV, asi que las horas quedan bien
+se ejecute donde se ejecute, y la app las pasa a la hora del televisor.
 
 Uso:  python -I EPG/generar.py [dias]
 Luego: gh release upload epg EPG/guia.xml.gz --clobber
@@ -32,6 +30,7 @@ RAIZ = os.path.dirname(os.path.abspath(__file__))
 CANALES = os.path.join(RAIZ, "canales.xml")
 SALIDA = os.path.join(RAIZ, "guia.xml.gz")
 COL = timezone(timedelta(hours=-5))          # Colombia, sin horario de verano
+POR_DEFECTO = COL                             # si la pagina no dijera su zona
 DIAS = int(sys.argv[1]) if len(sys.argv) > 1 else 3
 HILOS = 4                                     # suave: no queremos otro bloqueo
 AGENTE = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
@@ -60,14 +59,22 @@ def bajar(sid, dia):
     return None
 
 
+def zona(pagina):
+    """La zona en la que esta escrita esta pagina, segun su propio reloj."""
+    m = re.search(r"utcOffset: *(-?\d+)", pagina)
+    if not m:
+        return POR_DEFECTO
+    return timezone(timedelta(hours=int(m.group(1))))
+
+
 def filas(pagina, dia):
     """Devuelve [(inicio, fin, titulo)] con fechas absolutas.
 
-    La tabla da solo HH:MM, en hora de Colombia; el dia lo pone la URL. Un
-    programa que termina antes de empezar cruza la medianoche, asi que su fin
-    cae al dia siguiente.
+    La tabla da solo HH:MM, en la zona que la pagina declara; el dia lo pone la
+    URL. Un programa que termina antes de empezar cruza la medianoche, asi que
+    su fin cae al dia siguiente.
     """
-    base = datetime.strptime(dia, "%Y-%m-%d").replace(tzinfo=COL)
+    base = datetime.strptime(dia, "%Y-%m-%d").replace(tzinfo=zona(pagina))
     out = []
     # Ojo con la clase: en unos canales es class="tbl_EPG_row" y en otros
     # class=" tbl_EPG_row " con espacios. Exigir que empiece justo dejaba sin
@@ -100,7 +107,8 @@ def relleno(titulo):
 
 
 def marca(d):
-    return d.astimezone(COL).strftime("%Y%m%d%H%M%S -0500")
+    """Fecha en formato XMLTV, conservando su propio desfase."""
+    return d.strftime("%Y%m%d%H%M%S %z")
 
 
 MOVISTAR = ("https://contentapi-co.cdn.telefonica.com/33/default/es-CO/schedules"
