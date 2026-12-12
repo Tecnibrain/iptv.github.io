@@ -1,0 +1,39 @@
+# Arma la guia de programacion dos veces al dia y la publica como adjunto de la
+# release "epg", que se sobrescribe.
+#
+# Un intento anterior fallo usando la herramienta de iptv-org: la guia salia
+# corrida tres horas. La causa no era la IP del ejecutor, como se penso; la
+# parrilla de gatotv.com es la misma desde Colombia y desde fuera, comprobado
+# pidiendo la misma pagina desde dos sitios. Era el parser de iptv-org. Este
+# flujo usa EPG/generar.py, que lee las horas tal cual y las fija en -05:00.
+name: Guia EPG
+
+on:
+  schedule:
+    - cron: '20 7,19 * * *'      # 02:20 y 14:20 en Colombia
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  guia:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Generar la guia
+        run: python -u EPG/generar.py 3
+
+      - name: Comprobar que las horas no salieron corridas
+        run: python -u EPG/comprobar.py
+
+      - name: Publicar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release upload epg EPG/guia.xml.gz --clobber
