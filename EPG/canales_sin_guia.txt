@@ -1,32 +1,45 @@
-CINE PREMIUM HD
-LOVE NATURE
-MEGA HD
-MYCAMTV
-TV+ HD
-WIN SPORTS HD
-WIN SPORTS+ HD
-TELEAMIGA
-DISCOVERY H&H HD
-FOOD NETWORK HD
-ESPN PREMIUM HD
-LATINA HD
-TELEMEDELLIN
-MYCAMTV LATINA
-PLAYBOY
-VENUS
-TELEVID
-ADULT SWIM HD
-SEXTREME
-BRAZZERS TV
-DIRECTV SPORTS
-DIRECTV SPORTS +
-DIRECTV SPORTS 2
-TV AGRO
-MIAMI TV
-RED + HD
-Blue radio
-La Kalle
-TV Familia
-ANIMASH
-MAX ANIME
-FRANCE 24 ESPANOL
+Canales de list.m3u que se quedan sin guia, y por que.
+Revisado el 2026-12-12 contra las 255 fuentes del proyecto iptv-org/epg.
+
+NO EXISTEN EN NINGUNA FUENTE (8)
+  Son canales pequenos, locales o sin parrilla publicada. No hay de donde
+  sacarlos salvo que el canal mismo publique algo.
+    CINE PREMIUM HD
+    MYCAMTV
+    MYCAMTV LATINA
+    TV+ HD
+    TELEMEDELLIN
+    Blue radio          (es radio, no tiene parrilla de TV)
+    La Kalle            (idem)
+    ANIMASH
+    MAX ANIME
+
+SOLO EN SIBA.COM.CO (3)
+  siba es colombiano y seria el emparejamiento exacto, pero solo responde a
+  IPs de Colombia y ademas bloqueo la nuestra por pedirle demasiado. Con el
+  flujo automatico corriendo en GitHub nunca va a responder.
+    TELEAMIGA
+    SEXTREME
+    TV Familia
+
+SOLO COMO CANAL DE OTRO PAIS (14)
+  Existe un canal con ese nombre, pero su parrilla es la de otro pais y no
+  coincide con la que se ve aqui. Poner una guia equivocada es peor que no
+  poner ninguna.
+    MEGA HD             (Mega de Chile / MEGA de Grecia)
+    LATINA HD           (Latina de Peru)
+    ESPN PREMIUM HD     (ESPN Premium de Argentina)
+    DIRECTV SPORTS      (DIRECTV Argentina y Uruguay)
+    DIRECTV SPORTS +
+    DIRECTV SPORTS 2
+    TV AGRO             (Agro TV de Rumania y Serbia)
+    RED + HD            (Canal RED de Espana, Red TV de Serbia)
+    MIAMI TV            (solo en tvpassport, parrilla de EE.UU.)
+    FRANCE 24 ESPANOL   (en cableplus.com.uy y tv.sfr.fr)
+    PLAYBOY             (Playboy TV de Brasil y Argentina)
+    VENUS
+    BRAZZERS TV         (solo fuentes europeas)
+
+Los de adultos y France 24 se podrian anadir si algun dia interesa: la
+programacion de un canal de peliculas no cambia tanto entre paises. Hay que
+escribir el raspador de cada fuente, que es trabajo aparte.

@@ -210,4 +210,20 @@
   <channel site="gatotv.com" lang="es" xmltv_id="infantil9" site_id="cartoonito_colombia">Canal Cartoonito (Colombia)</channel>
   <!-- TOONCAST -->
   <channel site="gatotv.com" lang="es" xmltv_id="Anime4" site_id="tooncast">Canal Tooncast</channel>
+  <!-- Estos no estan en gatotv. Movistar Colombia los da por una API JSON
+       con marcas de tiempo Unix, asi que no hay zona horaria que adivinar. -->
+  <!-- LOVE NATURE -->
+  <channel site="tv.movistar.co" lang="es" xmltv_id="documentales8" site_id="lch5674">Love Nature</channel>
+  <!-- WIN SPORTS HD -->
+  <channel site="tv.movistar.co" lang="es" xmltv_id="deportes9" site_id="lch2761">Win Sports</channel>
+  <!-- WIN SPORTS+ HD -->
+  <channel site="tv.movistar.co" lang="es" xmltv_id="deportes10" site_id="lch3972">Win+Futbol</channel>
+  <!-- DISCOVERY H&amp;H HD -->
+  <channel site="tv.movistar.co" lang="es" xmltv_id="entretenimiento25" site_id="lch3911">Discovery H&amp;H</channel>
+  <!-- FOOD NETWORK HD -->
+  <channel site="tv.movistar.co" lang="es" xmltv_id="cocina1" site_id="lch2611">Food Network</channel>
+  <!-- TELEVID -->
+  <channel site="tv.movistar.co" lang="es" xmltv_id="Religioso3" site_id="lch5579">TELEVID</channel>
+  <!-- ADULT SWIM HD -->
+  <channel site="tv.movistar.co" lang="es" xmltv_id="Anime1" site_id="lch2639">AdultSwim</channel>
 </channels>

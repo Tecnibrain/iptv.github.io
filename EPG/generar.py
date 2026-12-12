@@ -1,5 +1,13 @@
 # -*- coding: utf-8 -*-
-"""Arma la guia (XMLTV) raspando gatotv.com y la deja en EPG/guia.xml.gz.
+"""Arma la guia (XMLTV) y la deja en EPG/guia.xml.gz.
+
+Dos fuentes, segun lo que diga el atributo site de cada canal en canales.xml:
+
+  gatotv.com     la mayoria, raspando la tabla de la pagina del canal.
+  tv.movistar.co los que gatotv no tiene (Win Sports, Win+, Discovery H&H,
+                 Food Network, Love Nature, TELEVID, Adult Swim). Es una API
+                 JSON con marcas de tiempo Unix, asi que no hay zona que
+                 adivinar ni pagina que raspar.
 
 gatotv entrega la parrilla en la zona horaria de la IP que pide. Desde Colombia
 sale en -05:00; desde un ejecutor de GitHub que caiga en la costa oeste sale en
@@ -14,7 +22,7 @@ se ejecute donde se ejecute, y la app las pasa a la hora del televisor.
 Uso:  python -I EPG/generar.py [dias]
 Luego: gh release upload epg EPG/guia.xml.gz --clobber
 """
-import re, html, gzip, sys, os, time, urllib.request, urllib.error
+import re, html, gzip, json, sys, os, time, urllib.request, urllib.error
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 
@@ -31,8 +39,8 @@ AGENTE = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, l
 def canales():
     txt = open(CANALES, encoding="utf-8").read()
     out = []
-    for m in re.finditer(r'<channel site="gatotv\.com"[^>]*xmltv_id="([^"]*)"[^>]*site_id="([^"]*)"[^>]*>([^<]*)</channel>', txt):
-        out.append((m.group(1), m.group(2), html.unescape(m.group(3))))
+    for m in re.finditer(r'<channel site="([^"]*)"[^>]*xmltv_id="([^"]*)"[^>]*site_id="([^"]*)"[^>]*>([^<]*)</channel>', txt):
+        out.append((m.group(1), m.group(2), m.group(3), html.unescape(m.group(4))))
     return out
 
 
@@ -89,8 +97,43 @@ def marca(d):
     return d.strftime("%Y%m%d%H%M%S %z")
 
 
-def uno(c):
-    tid, sid, nombre = c
+MOVISTAR = ("https://contentapi-co.cdn.telefonica.com/33/default/es-CO/schedules"
+            "?ca_deviceTypes=null%7C401&ca_channelmaps=166%7Cnull"
+            "&fields=Title,Start,End&orderBy=START_TIME%3Aa&filteravailability=false"
+            "&starttime={ini}&endtime={fin}&livechannelpids={sid}&offset=0&limit=1000")
+
+
+def de_movistar(sid):
+    """Programacion de un canal de Movistar Colombia.
+
+    Devuelve horas en -05:00: la API da segundos Unix, un instante exacto, asi
+    que la zona la elegimos nosotros y ponemos la del pais.
+    """
+    desde = datetime.now(COL).replace(hour=0, minute=0, second=0, microsecond=0)
+    hasta = desde + timedelta(days=DIAS)
+    url = MOVISTAR.format(ini=int(desde.timestamp()), fin=int(hasta.timestamp()), sid=sid)
+    ult = None
+    for intento in range(3):
+        try:
+            r = urllib.request.urlopen(
+                urllib.request.Request(url, headers={"User-Agent": AGENTE}), timeout=30)
+            datos = json.loads(r.read().decode("utf-8", "replace"))
+            out = []
+            for it in datos.get("Content", []):
+                ini, fin, tit = it.get("Start"), it.get("End"), (it.get("Title") or "").strip()
+                if not (ini and fin and tit) or fin <= ini:
+                    continue
+                out.append((datetime.fromtimestamp(ini, COL),
+                            datetime.fromtimestamp(fin, COL), tit))
+            return out
+        except Exception as e:
+            ult = e
+            time.sleep(1.5 * (intento + 1))
+    print("  sin datos de movistar %s: %s" % (sid, ult))
+    return []
+
+
+def de_gatotv(sid):
     hoy = datetime.now(COL).date()
     progs = {}
     for i in range(DIAS):
@@ -100,7 +143,13 @@ def uno(c):
             continue
         for ini, fin, titulo in filas(p, dia):
             progs[(ini, fin)] = titulo          # repetidos entre dias: uno solo
-    return tid, nombre, sorted((i, f, t) for (i, f), t in progs.items())
+    return [(i, f, t) for (i, f), t in progs.items()]
+
+
+def uno(c):
+    sitio, tid, sid, nombre = c
+    progs = de_movistar(sid) if sitio == "tv.movistar.co" else de_gatotv(sid)
+    return tid, nombre, sorted(progs)
 
 
 def main():
