@@ -3,7 +3,7 @@
   <!-- A&amp;E HD -->
   <channel site="gatotv.com" lang="es" xmltv_id="entretenimiento1" site_id="a_y_e_colombia">Canal A&amp;E (Colombia)</channel>
   <!-- AMC HD -->
-  <channel site="gatotv.com" lang="es" xmltv_id="entretenimiento2" site_id="amc_colombia">Canal AMC (Colombia)</channel>
+  <channel site="tv.movistar.co" lang="es" xmltv_id="entretenimiento2" site_id="lch2571">AMC HD</channel>
   <!-- Film &amp; arts HD -->
   <channel site="gatotv.com" lang="es" xmltv_id="entretenimiento3" site_id="film_and_arts">Canal Film &amp; Arts</channel>
   <!-- AXN HD -->
@@ -61,7 +61,7 @@
   <!-- DISCOVERY SCIENCE HD -->
   <channel site="gatotv.com" lang="es" xmltv_id="documentales11" site_id="discovery_science_latinoamerica">Canal Discovery Science (Latinoamérica)</channel>
   <!-- NAT GEO HD -->
-  <channel site="gatotv.com" lang="es" xmltv_id="documentales3" site_id="national_geographic_colombia">Canal National Geographic (Colombia)</channel>
+  <channel site="tv.movistar.co" lang="es" xmltv_id="documentales3" site_id="lch2637">NAT GEO</channel>
   <!-- NICK JR -->
   <channel site="gatotv.com" lang="es" xmltv_id="infantil5" site_id="nick_jr">Canal Nick Jr.</channel>
   <!-- ESPN 5 HD -->
@@ -71,19 +71,19 @@
   <!-- RCN HD -->
   <channel site="gatotv.com" lang="es" xmltv_id="Nacionales1" site_id="rcn_colombia">Canal RCN (Colombia)</channel>
   <!-- STAR CHANNEL HD -->
-  <channel site="gatotv.com" lang="es" xmltv_id="cine25" site_id="star_channel_colombia">Canal Star Channel (Colombia)</channel>
+  <channel site="tv.movistar.co" lang="es" xmltv_id="cine25" site_id="lch2692">STAR CHANNEL</channel>
   <!-- STAR TVE HD -->
   <channel site="gatotv.com" lang="es" xmltv_id="entretenimiento15" site_id="star_tve">Canal Star TVE</channel>
   <!-- SONY HD -->
-  <channel site="gatotv.com" lang="es" xmltv_id="entretenimiento16" site_id="sony_colombia">Canal Sony Colombia</channel>
+  <channel site="tv.movistar.co" lang="es" xmltv_id="entretenimiento16" site_id="lch2625">Sony</channel>
   <!-- SPACE HD -->
   <channel site="gatotv.com" lang="es" xmltv_id="cine8" site_id="space_colombia">Canal Space (Colombia)</channel>
   <!-- STUDIO UNIVERSAL HD -->
-  <channel site="gatotv.com" lang="es" xmltv_id="cine9" site_id="studio_universal_colombia">Canal Studio Universal (Colombia)</channel>
+  <channel site="tv.movistar.co" lang="es" xmltv_id="cine9" site_id="lch2632">Studio Universal</channel>
   <!-- SUN CHANNEL HD -->
   <channel site="gatotv.com" lang="es" xmltv_id="entretenimiento17" site_id="sun_channel">Canal Sun Channel</channel>
   <!-- TNT HD -->
-  <channel site="gatotv.com" lang="es" xmltv_id="cine10" site_id="tnt_colombia">Canal TNT (Colombia)</channel>
+  <channel site="tv.movistar.co" lang="es" xmltv_id="cine10" site_id="lch3772">TNT</channel>
   <!-- TYC SPORTS HD -->
   <channel site="gatotv.com" lang="es" xmltv_id="deportes8" site_id="tyc_sports">Canal TyC Sports</channel>
   <!-- TNT SERIES HD -->
@@ -93,7 +93,7 @@
   <!-- SyFy -->
   <channel site="gatotv.com" lang="es" xmltv_id="entretenimiento20" site_id="syfy_colombia">Canal Syfy (Colombia)</channel>
   <!-- UNIVERSAL CHANNEL HD -->
-  <channel site="gatotv.com" lang="es" xmltv_id="entretenimiento21" site_id="universal_tv_colombia">Canal Universal TV (Colombia)</channel>
+  <channel site="tv.movistar.co" lang="es" xmltv_id="entretenimiento21" site_id="lch2629">Universal TV</channel>
   <!-- UNIVERSAL PREMIERE HD -->
   <channel site="gatotv.com" lang="es" xmltv_id="cine12" site_id="universal_premiere">Canal Universal Premiere</channel>
   <!-- ENLACE -->
@@ -115,7 +115,7 @@
   <!-- E! HD -->
   <channel site="gatotv.com" lang="es" xmltv_id="entretenimiento26" site_id="e_entertainment_television_colombia">Canal E! Entertainment Television (Colombia)</channel>
   <!-- GOLF CHANNEL HD -->
-  <channel site="gatotv.com" lang="es" xmltv_id="deportes12" site_id="m_golf">Canal Golf</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="deportes12" site_id="golf_channel_latinoamerica">Canal Golf</channel>
   <!-- CANAL INSTITUCIONAL -->
   <channel site="gatotv.com" lang="es" xmltv_id="Regionales2" site_id="institucional_colombia">Canal Institucional (Colombia)</channel>
   <!-- CNN ESPANOL -->
@@ -137,7 +137,7 @@
   <!-- UNIVERSAL COMEDY HD -->
   <channel site="gatotv.com" lang="es" xmltv_id="entretenimiento30" site_id="universal_comedy">Canal Universal Comedy</channel>
   <!-- WARNER CHANNEL HD -->
-  <channel site="gatotv.com" lang="es" xmltv_id="cine14" site_id="warner_tv_colombia">Canal Warner TV (Colombia)</channel>
+  <channel site="tv.movistar.co" lang="es" xmltv_id="cine14" site_id="lch3769">Warner Channel</channel>
   <!-- TNT NOVELAS HD -->
   <channel site="gatotv.com" lang="es" xmltv_id="novelas2" site_id="tnt_novelas_colombia">Canal TNT Novelas (Colombia)</channel>
   <!-- SONY MOVIES HD -->
@@ -175,7 +175,7 @@
   <!-- DE PELICULA -->
   <channel site="gatotv.com" lang="es" xmltv_id="cine6" site_id="de_pelicula">Canal De Película</channel>
   <!-- HBO PLUS HD -->
-  <channel site="gatotv.com" lang="es" xmltv_id="cine17" site_id="hbo_plus">Canal HBO Plus</channel>
+  <channel site="tv.movistar.co" lang="es" xmltv_id="cine17" site_id="lch2617">HBO PLUS ESTE</channel>
   <!-- UNIVERSAL CINEMA HD -->
   <channel site="gatotv.com" lang="es" xmltv_id="cine18" site_id="universal_cinema">Canal Universal Cinema</channel>
   <!-- UNIVERSAL PREMIERE HD -->

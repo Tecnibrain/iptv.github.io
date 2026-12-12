@@ -43,3 +43,15 @@ SOLO COMO CANAL DE OTRO PAIS (14)
 Los de adultos y France 24 se podrian anadir si algun dia interesa: la
 programacion de un canal de peliculas no cambia tanto entre paises. Hay que
 escribir el raspador de cada fuente, que es trabajo aparte.
+
+AÑADIDO EL 2026-12-12
+  Diez canales que figuraban emparejados pero salian vacios ya traen guia:
+  AMC, NAT GEO, STAR CHANNEL, SONY, STUDIO UNIVERSAL, TNT, WARNER CHANNEL,
+  UNIVERSAL CHANNEL y HBO PLUS se pasaron a tv.movistar.co, porque gatotv
+  publica la pagina del canal pero sin parrilla; GOLF CHANNEL se quedo en
+  gatotv con otro site_id (golf_channel_latinoamerica en vez de m_golf).
+
+  Siguen sin guia, ni en gatotv ni en Movistar:
+    TNT SPORTS HD
+    SyFy
+    GolTv HD

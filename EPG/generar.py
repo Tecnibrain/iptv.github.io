@@ -76,7 +76,10 @@ def filas(pagina, dia):
     """
     base = datetime.strptime(dia, "%Y-%m-%d").replace(tzinfo=zona(pagina))
     out = []
-    for f in re.findall(r'<tr class="tbl_EPG_row[^"]*">(.*?)</tr>', pagina, re.S):
+    # Ojo con la clase: en unos canales es class="tbl_EPG_row" y en otros
+    # class=" tbl_EPG_row " con espacios. Exigir que empiece justo dejaba sin
+    # guia a TNT, Star Channel, Warner y TNT Sports, que si la tienen.
+    for f in re.findall(r'<tr class="[^"]*tbl_EPG_row[^"]*">(.*?)</tr>', pagina, re.S):
         horas = re.findall(r'<time datetime="(\d\d):(\d\d)"', f)
         tit = re.findall(r'<span>([^<]+)</span>', f)
         if len(horas) < 2 or not tit:
