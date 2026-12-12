@@ -14,10 +14,18 @@ sale en -05:00; desde un ejecutor de GitHub que caiga en la costa oeste sale en
 -08:00, con todo corrido tres horas. Se vio en vivo: Noticias Caracol a las
 09:30 en vez de las 12:30.
 
-Por suerte la pagina dice en que zona esta: el reloj de arriba lleva un
-`utcOffset: -5` que el servidor escribe segun esa misma geolocalizacion. Se lee
-de cada pagina y se escribe tal cual en el XMLTV, asi que las horas quedan bien
-se ejecute donde se ejecute, y la app las pasa a la hora del televisor.
+La pagina dice en que zona esta: el reloj de la cabecera lleva un `utcOffset`
+que el servidor escribe por esa misma geolocalizacion. Se lee de cada pagina y
+se escribe tal cual en el XMLTV, asi que las horas quedan bien se ejecute donde
+se ejecute, y la app las pasa a la hora del televisor.
+
+Esto se dudo y se quito una vez, porque el mismo canal daba -5 unas veces y -6
+otras. No era ruido: cuando la pagina viene en -6 sus horas vienen una hora
+antes, y al convertirlas queda el mismo instante. Contrastado con Movistar, que
+entrega marcas de tiempo Unix y no admite dudas: HBO Xtreme empieza "Destino
+final 4" a las 02:35 de Colombia, y gatotv lo da a las 02:36 tanto desde una
+pagina en -5 como desde una en -6. Sin esto, los ejecutores de GitHub, que
+reciben -06:00, publican la guia corrida una hora.
 
 Uso:  python -I EPG/generar.py [dias]
 Luego: gh release upload epg EPG/guia.xml.gz --clobber
@@ -59,7 +67,7 @@ def bajar(sid, dia):
     return None
 
 
-def zona(pagina):
+def desfase(pagina):
     """La zona en la que esta escrita esta pagina, segun su propio reloj."""
     m = re.search(r"utcOffset: *(-?\d+)", pagina)
     if not m:
@@ -74,7 +82,7 @@ def filas(pagina, dia):
     URL. Un programa que termina antes de empezar cruza la medianoche, asi que
     su fin cae al dia siguiente.
     """
-    base = datetime.strptime(dia, "%Y-%m-%d").replace(tzinfo=zona(pagina))
+    base = datetime.strptime(dia, "%Y-%m-%d").replace(tzinfo=desfase(pagina))
     out = []
     # Ojo con la clase: en unos canales es class="tbl_EPG_row" y en otros
     # class=" tbl_EPG_row " con espacios. Exigir que empiece justo dejaba sin
@@ -148,11 +156,31 @@ def de_movistar(sid):
 
 
 def de_gatotv(sid):
+    """Los dias de un canal, todos de la misma zona.
+
+    Cada peticion puede caer en un servidor distinto, y los de -6 no sirven la
+    misma parrilla que los de -5: cambian titulos y cortes. Mezclar dias de
+    unos y otros dejaba huecos de una hora, y asi se quedo HBO Xtreme sin
+    programa en el televisor. Si un dia llega con otra zona se vuelve a pedir;
+    si insiste, se usa igual, que un dia descolocado es menos malo que un dia
+    de menos.
+    """
     hoy = datetime.now(COL).date()
     progs = {}
+    suya = None
     for i in range(DIAS):
         dia = (hoy + timedelta(days=i)).isoformat()
-        p = bajar(sid, dia)
+        p = None
+        for intento in range(3):
+            p = bajar(sid, dia)
+            if not p:
+                break
+            z = desfase(p)
+            if suya is None:
+                suya = z
+            if z == suya:
+                break
+            time.sleep(1.0)
         if not p:
             continue
         for ini, fin, titulo in filas(p, dia):

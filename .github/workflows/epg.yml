@@ -1,11 +1,15 @@
 # Arma la guia de programacion dos veces al dia y la publica como adjunto de la
 # release "epg", que se sobrescribe.
 #
-# gatotv.com entrega la parrilla en la zona de la IP que pide: desde Colombia
-# en -05:00 y desde un ejecutor de la costa oeste en -08:00, con todo corrido
-# tres horas. Por eso fallaron los intentos anteriores. generar.py lee ahora el
-# desfase que la propia pagina declara y lo escribe tal cual, asi que da igual
-# donde corra; comprobar.py lo verifica antes de publicar.
+# gatotv.com entrega la parrilla en la zona del servidor que atiende: a los
+# ejecutores de GitHub les llega en -06:00, una hora corrida, y aqui en -05:00.
+# La pagina declara cual es en el utcOffset de su reloj, y generar.py lo lee y
+# lo escribe tal cual; contrastado con la parrilla de Movistar, que da
+# instantes exactos, las horas salen bien por los dos caminos.
+#
+# Aun asi se comprueba antes de publicar, porque esto ya fallo una vez: si los
+# noticieros no caen en su hora se reintenta, y si tampoco, no se publica y la
+# guia anterior sigue sirviendo. Vale mas vieja que corrida.
 name: Guia EPG
 
 on:
@@ -27,11 +31,15 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Generar la guia
-        run: python -u EPG/generar.py 3
-
-      - name: Comprobar que las horas no salieron corridas
-        run: python -u EPG/comprobar.py
+      - name: Generar la guia y comprobar que las horas cuadran
+        run: |
+          for intento in 1 2 3; do
+            echo "== intento $intento =="
+            python -u EPG/generar.py 3 && python -u EPG/comprobar.py && exit 0
+            sleep 20
+          done
+          echo "::error::Tres intentos y las horas no cuadran. No se publica."
+          exit 1
 
       - name: Publicar
         env:
