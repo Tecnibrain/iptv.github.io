@@ -1,7 +1,7 @@
 {
-  "versionCode": 137,
-  "versionName": "1.9.68",
+  "versionCode": 139,
+  "versionName": "1.9.70",
   "apkUrl": "https://github.com/Tecnibrain/iptv.github.io/releases/latest/download/app-debug.apk",
-  "changelog": "• La programacion se lee mucho mejor: en blanco y mas grande, tanto en la rejilla como sobre el video\n• Barra de avance del programa mas gruesa\n• El foco de la pantalla principal queda en un recuadro blanco, sin adornos",
+  "changelog": "• Reproductor rediseñado entero: placa del canal con la punta en diagonal, capsulas AHORA y LUEGO, barra de avance con perilla y botones de neon violeta\n• Los botones de abajo estrenan iconos de enlace y de reintentar",
   "mandatory": false
 }
