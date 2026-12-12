@@ -47,7 +47,9 @@ jobs:
           node -r @swc-node/register scripts/commands/epg/grab.ts \
             --channels=../EPG/canales.xml \
             --days=2 \
-            --maxConnections=5 \
+            --maxConnections=2 \
+            --timeout=90000 \
+            --delay=300 \
             --output=../EPG/guia.xml
 
       - name: Corregir el desfase horario de gatotv

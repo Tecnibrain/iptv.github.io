@@ -22,8 +22,12 @@ import sys
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 
-SONDA_REF = "sonda_siba"      # referencia fiable
-SONDA_MED = "sonda_gatotv"    # la que puede venir corrida
+# Parejas (referencia fiable, posible desfase). Se usa la primera con datos en
+# ambos lados: si un canal deja de publicar, quedan las otras.
+PAREJAS = [("sonda_ref_a", "sonda_med_a"),
+           ("sonda_ref_b", "sonda_med_b"),
+           ("sonda_ref_c", "sonda_med_c")]
+SONDAS = {n for par in PAREJAS for n in par}
 TOLERANCIA = 180              # segundos para dar dos horarios por iguales
 PASO = 900                    # se prueban desplazamientos de 15 en 15 minutos
 LIMITE = 12 * 3600            # hasta 12 horas en cualquier sentido
@@ -72,17 +76,24 @@ def main(ruta_guia, ruta_canales):
     arbol = ET.parse(ruta_guia)
     raiz = arbol.getroot()
 
-    ref, med = inicios(raiz, SONDA_REF), inicios(raiz, SONDA_MED)
-    print(f"sonda referencia: {len(ref)} programas | sonda a medir: {len(med)}")
-
-    desfase, aciertos, total = medir(ref, med)
+    desfase = aciertos = total = None
+    for nref, nmed in PAREJAS:
+        ref, med = inicios(raiz, nref), inicios(raiz, nmed)
+        print(f"{nref}: {len(ref)} programas | {nmed}: {len(med)}")
+        if ref and med:
+            desfase, aciertos, total = medir(ref, med)
+            if aciertos >= MIN_ACIERTOS and aciertos >= total * 0.5:
+                break
+    if desfase is None:
+        print("::error::Ninguna pareja de sondas trajo datos por los dos lados.")
+        return 1
     if desfase is None or aciertos < MIN_ACIERTOS or aciertos < total * 0.5:
         print(f"::error::No se pudo medir el desfase con seguridad "
               f"(coinciden {aciertos} de {total}). No se publica.")
         return 1
     print(f"desfase medido: {desfase/3600:+.2f} h  ({aciertos} de {total} horarios cuadran)")
 
-    de_gatotv = canales_de(ruta_canales, "gatotv.com") - {SONDA_MED}
+    de_gatotv = canales_de(ruta_canales, "gatotv.com") - SONDAS
     if desfase != 0:
         tocados = 0
         for p in raiz.iter("programme"):
@@ -100,7 +111,7 @@ def main(ruta_guia, ruta_canales):
     for etiqueta in ("channel", "programme"):
         clave = "id" if etiqueta == "channel" else "channel"
         for nodo in [n for n in raiz.findall(etiqueta)
-                     if n.get(clave) in (SONDA_REF, SONDA_MED)]:
+                     if n.get(clave) in SONDAS]:
             raiz.remove(nodo)
 
     arbol.write(ruta_guia, encoding="UTF-8", xml_declaration=True)

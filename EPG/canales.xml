@@ -123,11 +123,15 @@
   <channel site="siba.com.co" lang="es" xmltv_id="deportes9" site_id="828">WIN SPORTS HD</channel>
   <channel site="siba.com.co" lang="es" xmltv_id="deportes10" site_id="828">WIN SPORTS+ HD</channel>
   <!--
-       Sondas para medir el desfase de gatotv: el MISMO canal (AMC) pedido a las dos
-       fuentes. siba da marcas de tiempo absolutas y sirve de referencia; comparando
-       una con otra, ajustar.py calcula cuanto hay que corregir gatotv en cada
-       ejecucion. Se borran de la guia final.
+       Sondas para medir el desfase de gatotv: los MISMOS canales pedidos a las dos
+       fuentes. siba da marcas de tiempo absolutas y sirve de referencia. Hay tres
+       parejas porque una fuente puede no responder; ajustar.py usa la primera que
+       traiga datos por los dos lados. Se borran de la guia final.
   -->
-  <channel site="siba.com.co" lang="es" xmltv_id="sonda_siba" site_id="532">AMC</channel>
-  <channel site="gatotv.com" lang="es" xmltv_id="sonda_gatotv" site_id="amc_colombia">Canal AMC (Colombia)</channel>
+  <channel site="siba.com.co" lang="es" xmltv_id="sonda_ref_a" site_id="394">CANAL CARACOL</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="sonda_med_a" site_id="caracol_colombia">Canal Caracol (Colombia)</channel>
+  <channel site="siba.com.co" lang="es" xmltv_id="sonda_ref_b" site_id="399">RCN</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="sonda_med_b" site_id="rcn_colombia">Canal RCN (Colombia)</channel>
+  <channel site="siba.com.co" lang="es" xmltv_id="sonda_ref_c" site_id="532">AMC</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="sonda_med_c" site_id="amc_colombia">Canal AMC (Colombia)</channel>
 </channels>
