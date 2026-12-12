@@ -7,3 +7,5 @@ listafull.m3u
 # los dos motores de video, y ademas nadie lo usa desde aqui. La app lo descarga de
 # la release (ver apkUrl en APK/update.json). El binario sigue en disco, sin seguir.
 APK/app-debug.apk
+EPG/guia.xml.gz
+EPG/__pycache__/

@@ -1,137 +1,213 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Canales de IPTVCAT emparejados con las guias de iptv-org.
-     xmltv_id = el tvg-id de list.m3u, para que la guia salga ya con NUESTROS
-     identificadores y la app no tenga que adivinar nada en el telefono. -->
 <channels>
-  <channel site="siba.com.co" lang="es" xmltv_id="entretenimiento1" site_id="380">A&amp;E HD</channel>
-  <channel site="siba.com.co" lang="es" xmltv_id="Anime1" site_id="592">ADULT SWIM HD</channel>
-  <channel site="siba.com.co" lang="es" xmltv_id="entretenimiento2" site_id="532">AMC HD</channel>
-  <channel site="siba.com.co" lang="es" xmltv_id="documentales7" site_id="382">ANIMAL PLANET HD</channel>
-  <channel site="siba.com.co" lang="es" xmltv_id="entretenimiento4" site_id="384">AXN HD</channel>
-  <channel site="siba.com.co" lang="es" xmltv_id="Regionales12" site_id="391">CABLE NOTICIAS</channel>
-  <channel site="siba.com.co" lang="es" xmltv_id="Nacionales2" site_id="401">CANAL 1 HD</channel>
-  <channel site="gatotv.com" lang="es" xmltv_id="entretenimiento22" site_id="13_de_colombia">CANAL 13 HD</channel>
-  <channel site="siba.com.co" lang="es" xmltv_id="Regionales13" site_id="1167">CANAL CAPITAL</channel>
-  <channel site="siba.com.co" lang="es" xmltv_id="Regionales2" site_id="398">CANAL INSTITUCIONAL</channel>
-  <channel site="siba.com.co" lang="es" xmltv_id="Regionales14" site_id="1081">CANAL TRO</channel>
-  <channel site="siba.com.co" lang="es" xmltv_id="Nacionales3" site_id="394">CARACOL HD</channel>
-  <channel site="siba.com.co" lang="es" xmltv_id="Nacionales4" site_id="394">CARACOL HD2</channel>
-  <channel site="siba.com.co" lang="es" xmltv_id="infantil1" site_id="404">CARTOON NETWORK HD</channel>
-  <channel site="siba.com.co" lang="es" xmltv_id="infantil9" site_id="1040">CARTOONITO</channel>
-  <channel site="siba.com.co" lang="es" xmltv_id="cine1" site_id="406">CINECANAL HD</channel>
-  <channel site="siba.com.co" lang="es" xmltv_id="cine2" site_id="1185">CINEMAX HD</channel>
-  <channel site="tv.movistar.co" lang="es" xmltv_id="noticias1" site_id="lch3866">CNN ESPANOL</channel>
-  <channel site="siba.com.co" lang="es" xmltv_id="entretenimiento23" site_id="646">COMEDY CENTRAL HD</channel>
-  <channel site="gatotv.com" lang="es" xmltv_id="Regionales15" site_id="city_tv">CityTv</channel>
-  <channel site="siba.com.co" lang="es" xmltv_id="cine6" site_id="420">DE PELICULA</channel>
-  <channel site="gatotv.com" lang="es" xmltv_id="entretenimiento24" site_id="dhe">DHE HD</channel>
-  <channel site="siba.com.co" lang="es" xmltv_id="documentales4" site_id="423">DISCOVERY CHANNEL HD</channel>
-  <channel site="tv.movistar.co" lang="es" xmltv_id="entretenimiento25" site_id="lch3911">DISCOVERY H&amp;H HD</channel>
-  <channel site="siba.com.co" lang="es" xmltv_id="infantil3" site_id="427">DISCOVERY KIDS HD</channel>
-  <channel site="gatotv.com" lang="es" xmltv_id="documentales11" site_id="discovery_science_latinoamerica">DISCOVERY SCIENCE HD</channel>
-  <channel site="siba.com.co" lang="es" xmltv_id="documentales1" site_id="426">DISCOVERY THEATER HD</channel>
-  <channel site="siba.com.co" lang="es" xmltv_id="documentales6" site_id="429">DISCOVERY TURBO</channel>
-  <channel site="siba.com.co" lang="es" xmltv_id="documentales9" site_id="588">DISCOVERY WORLD HD</channel>
-  <channel site="siba.com.co" lang="es" xmltv_id="infantil4" site_id="430">DISNEY CHANNEL HD</channel>
-  <channel site="siba.com.co" lang="es" xmltv_id="infantil8" site_id="1142">DISNEY JUNIOR</channel>
-  <channel site="gatotv.com" lang="es" xmltv_id="noticias3" site_id="dw_latinoamerica">DW ESPANOL</channel>
-  <channel site="directv.com" lang="es" xmltv_id="entretenimiento26" site_id="1538b39f-3303-44d0-a98f-dbfb77ce13df">E! HD</channel>
-  <channel site="siba.com.co" lang="es" xmltv_id="cocina2" site_id="485">EL GOURMET HD</channel>
-  <channel site="siba.com.co" lang="es" xmltv_id="Religioso1" site_id="493">ENLACE</channel>
-  <channel site="siba.com.co" lang="es" xmltv_id="deportes1" site_id="494">ESPN 2 HD</channel>
-  <channel site="siba.com.co" lang="es" xmltv_id="deportes2" site_id="1551">ESPN 3 HD</channel>
-  <channel site="siba.com.co" lang="es" xmltv_id="deportes3" site_id="496">ESPN 4 HD</channel>
-  <channel site="siba.com.co" lang="es" xmltv_id="deportes18" site_id="506">ESPN 5 HD</channel>
-  <channel site="siba.com.co" lang="es" xmltv_id="deportes7" site_id="651">ESPN 6 HD</channel>
-  <channel site="siba.com.co" lang="es" xmltv_id="deportes6" site_id="701">ESPN 7 HD</channel>
-  <channel site="siba.com.co" lang="es" xmltv_id="deportes5" site_id="495">ESPN HD</channel>
-  <channel site="gatotv.com" lang="es" xmltv_id="deportes13" site_id="espn_premium_chile">ESPN PREMIUM HD</channel>
-  <channel site="siba.com.co" lang="es" xmltv_id="Religioso2" site_id="500">EWTN</channel>
-  <channel site="siba.com.co" lang="es" xmltv_id="cocina1" site_id="1104">FOOD NETWORK HD</channel>
-  <channel site="siba.com.co" lang="es" xmltv_id="cine27" site_id="509">FX HD</channel>
-  <channel site="gatotv.com" lang="es" xmltv_id="entretenimiento3" site_id="film_and_arts">Film &amp; arts HD</channel>
-  <channel site="siba.com.co" lang="es" xmltv_id="cine20" site_id="513">GOLDEN</channel>
-  <channel site="gatotv.com" lang="es" xmltv_id="cine24" site_id="golden_edge">GOLDEN EDGE HD</channel>
-  <channel site="gatotv.com" lang="es" xmltv_id="cine30" site_id="golden_premier_2">GOLDEN PREMIER 2</channel>
-  <channel site="gatotv.com" lang="es" xmltv_id="deportes12" site_id="golf_channel_latinoamerica">GOLF CHANNEL HD</channel>
-  <channel site="gatotv.com" lang="es" xmltv_id="deportes14" site_id="goltv_latinoamerica">GolTv HD</channel>
-  <channel site="gatotv.com" lang="es" xmltv_id="cine3" site_id="hbo_2_latinoamerica">HBO 2 HD</channel>
-  <channel site="gatotv.com" lang="es" xmltv_id="cine15" site_id="hbo_family_latinoamerica">HBO FAMILY HD</channel>
-  <channel site="gatotv.com" lang="es" xmltv_id="cine4" site_id="hbo_colombia">HBO HD</channel>
-  <channel site="gatotv.com" lang="es" xmltv_id="cine23" site_id="hbo_mundi">HBO MUNDI HD</channel>
-  <channel site="gatotv.com" lang="es" xmltv_id="cine17" site_id="hbo_plus">HBO PLUS HD</channel>
-  <channel site="gatotv.com" lang="es" xmltv_id="cine21" site_id="hbo_pop">HBO POP HD</channel>
-  <channel site="gatotv.com" lang="es" xmltv_id="cine28" site_id="hbo_signature_latinoamerica">HBO SIGNATURE</channel>
-  <channel site="gatotv.com" lang="es" xmltv_id="cine5" site_id="hbo_xtreme">HBO XTREME HD</channel>
-  <channel site="gatotv.com" lang="es" xmltv_id="documentales5" site_id="history_2_colombia">HISTORY 2 HD</channel>
-  <channel site="siba.com.co" lang="es" xmltv_id="documentales2" site_id="521">HISTORY CHANNEL HD</channel>
-  <channel site="gatotv.com" lang="es" xmltv_id="entretenimiento12" site_id="hola_tv">HOLA TV</channel>
-  <channel site="siba.com.co" lang="es" xmltv_id="Musica3" site_id="523">HTV</channel>
-  <channel site="gatotv.com" lang="es" xmltv_id="entretenimiento27" site_id="las_estrellas_colombia">LAS ESTRELLAS HD</channel>
-  <channel site="siba.com.co" lang="es" xmltv_id="entretenimiento5" site_id="1128">LIFETIME</channel>
-  <channel site="tv.movistar.co" lang="es" xmltv_id="documentales8" site_id="lch5674">LOVE NATURE</channel>
-  <channel site="gatotv.com" lang="es" xmltv_id="entretenimiento13" site_id="mega_chile">MEGA HD</channel>
-  <channel site="siba.com.co" lang="es" xmltv_id="entretenimiento10" site_id="544">MTV HD</channel>
-  <channel site="siba.com.co" lang="es" xmltv_id="documentales3" site_id="900">NAT GEO HD</channel>
-  <channel site="tv.movistar.co" lang="es" xmltv_id="infantil7" site_id="lch2735">NICK HD</channel>
-  <channel site="siba.com.co" lang="es" xmltv_id="infantil5" site_id="551">NICK JR</channel>
-  <channel site="siba.com.co" lang="es" xmltv_id="noticias2" site_id="554">NTN 24</channel>
-  <channel site="siba.com.co" lang="es" xmltv_id="novelas1" site_id="555">PASIONES HD</channel>
-  <channel site="siba.com.co" lang="es" xmltv_id="adulto3" site_id="556">PLAYBOY</channel>
-  <channel site="siba.com.co" lang="es" xmltv_id="Nacionales1" site_id="399">RCN HD</channel>
-  <channel site="siba.com.co" lang="es" xmltv_id="Nacionales6" site_id="399">RCN HD2</channel>
-  <channel site="siba.com.co" lang="es" xmltv_id="Regionales16" site_id="421">RED + HD</channel>
-  <channel site="siba.com.co" lang="es" xmltv_id="Nacionales5" site_id="570">SENAL COLOMBIA HD</channel>
-  <channel site="siba.com.co" lang="es" xmltv_id="adultO7" site_id="565">SEXTREME</channel>
-  <channel site="siba.com.co" lang="es" xmltv_id="entretenimiento16" site_id="571">SONY HD</channel>
-  <channel site="gatotv.com" lang="es" xmltv_id="cine29" site_id="sony_movies_colombia">SONY MOVIES HD</channel>
-  <channel site="siba.com.co" lang="es" xmltv_id="cine8" site_id="574">SPACE HD</channel>
-  <channel site="siba.com.co" lang="es" xmltv_id="cine25" site_id="503">STAR CHANNEL HD</channel>
-  <channel site="gatotv.com" lang="es" xmltv_id="entretenimiento15" site_id="star_tve">STAR TVE HD</channel>
-  <channel site="siba.com.co" lang="es" xmltv_id="cine9" site_id="577">STUDIO UNIVERSAL HD</channel>
-  <channel site="gatotv.com" lang="es" xmltv_id="entretenimiento17" site_id="sun_channel">SUN CHANNEL HD</channel>
-  <channel site="gatotv.com" lang="es" xmltv_id="entretenimiento20" site_id="syfy_colombia">SyFy</channel>
-  <channel site="siba.com.co" lang="es" xmltv_id="Regionales18" site_id="579">TELEAMIGA</channel>
-  <channel site="siba.com.co" lang="es" xmltv_id="Regionales8" site_id="1068">TELEANTIOQUIA HD</channel>
-  <channel site="siba.com.co" lang="es" xmltv_id="Regionales9" site_id="1166">TELECAFE</channel>
-  <channel site="siba.com.co" lang="es" xmltv_id="Regionales10" site_id="1079">TELECARIBE</channel>
-  <channel site="siba.com.co" lang="es" xmltv_id="Regionales1" site_id="1168">TELEISLAS</channel>
-  <channel site="siba.com.co" lang="es" xmltv_id="entretenimiento18" site_id="1127">TELEMUNDO</channel>
-  <channel site="siba.com.co" lang="es" xmltv_id="Regionales11" site_id="1080">TELEPACIFICO</channel>
-  <channel site="tv.movistar.co" lang="es" xmltv_id="Religioso3" site_id="lch5579">TELEVID</channel>
-  <channel site="siba.com.co" lang="es" xmltv_id="entretenimiento6" site_id="1051">TLC</channel>
-  <channel site="siba.com.co" lang="es" xmltv_id="cine10" site_id="589">TNT HD</channel>
-  <channel site="siba.com.co" lang="es" xmltv_id="novelas2" site_id="1046">TNT NOVELAS HD</channel>
-  <channel site="siba.com.co" lang="es" xmltv_id="entretenimiento7" site_id="524">TNT SERIES HD</channel>
-  <channel site="siba.com.co" lang="es" xmltv_id="entretenimiento33" site_id="524">TNT SERIES SD</channel>
-  <channel site="gatotv.com" lang="es" xmltv_id="deportes4" site_id="tnt_sports">TNT SPORTS HD</channel>
-  <channel site="siba.com.co" lang="es" xmltv_id="Anime4" site_id="682">TOONCAST</channel>
-  <channel site="siba.com.co" lang="es" xmltv_id="Musica2" site_id="1070">TRECE</channel>
-  <channel site="siba.com.co" lang="es" xmltv_id="Regionales17" site_id="593">TV AGRO</channel>
-  <channel site="siba.com.co" lang="es" xmltv_id="Religioso4" site_id="1055">TV Familia</channel>
-  <channel site="gatotv.com" lang="es" xmltv_id="deportes8" site_id="tyc_sports">TYC SPORTS HD</channel>
-  <channel site="siba.com.co" lang="es" xmltv_id="entretenimiento21" site_id="598">UNIVERSAL CHANNEL HD</channel>
-  <channel site="gatotv.com" lang="es" xmltv_id="cine18" site_id="universal_cinema">UNIVERSAL CINEMA HD</channel>
-  <channel site="gatotv.com" lang="es" xmltv_id="entretenimiento30" site_id="universal_comedy">UNIVERSAL COMEDY HD</channel>
-  <channel site="gatotv.com" lang="es" xmltv_id="cine12" site_id="universal_premiere">UNIVERSAL PREMIERE HD</channel>
-  <channel site="gatotv.com" lang="es" xmltv_id="cine19" site_id="universal_premiere">UNIVERSAL PREMIERE HD</channel>
-  <channel site="gatotv.com" lang="es" xmltv_id="cine26" site_id="universal_premiere">UNIVERSAL PREMIERE O HD</channel>
-  <channel site="gatotv.com" lang="es" xmltv_id="entretenimiento31" site_id="universal_reality">UNIVERSAL REALITY HD</channel>
-  <channel site="siba.com.co" lang="es" xmltv_id="entretenimiento32" site_id="1217">UNIVISION HD</channel>
-  <channel site="siba.com.co" lang="es" xmltv_id="adulto4" site_id="601">VENUS</channel>
-  <channel site="siba.com.co" lang="es" xmltv_id="cine14" site_id="608">WARNER CHANNEL HD</channel>
-  <channel site="siba.com.co" lang="es" xmltv_id="deportes9" site_id="828">WIN SPORTS HD</channel>
-  <channel site="siba.com.co" lang="es" xmltv_id="deportes10" site_id="828">WIN SPORTS+ HD</channel>
-  <!--
-       Sondas para medir el desfase de gatotv: los MISMOS canales pedidos a las dos
-       fuentes. siba da marcas de tiempo absolutas y sirve de referencia. Hay tres
-       parejas porque una fuente puede no responder; ajustar.py usa la primera que
-       traiga datos por los dos lados. Se borran de la guia final.
-  -->
-  <channel site="siba.com.co" lang="es" xmltv_id="sonda_ref_a" site_id="394">CANAL CARACOL</channel>
-  <channel site="gatotv.com" lang="es" xmltv_id="sonda_med_a" site_id="caracol_colombia">Canal Caracol (Colombia)</channel>
-  <channel site="siba.com.co" lang="es" xmltv_id="sonda_ref_b" site_id="399">RCN</channel>
-  <channel site="gatotv.com" lang="es" xmltv_id="sonda_med_b" site_id="rcn_colombia">Canal RCN (Colombia)</channel>
-  <channel site="siba.com.co" lang="es" xmltv_id="sonda_ref_c" site_id="532">AMC</channel>
-  <channel site="gatotv.com" lang="es" xmltv_id="sonda_med_c" site_id="amc_colombia">Canal AMC (Colombia)</channel>
+  <!-- A&amp;E HD -->
+  <channel site="gatotv.com" lang="es" xmltv_id="entretenimiento1" site_id="a_y_e_colombia">Canal A&amp;E (Colombia)</channel>
+  <!-- AMC HD -->
+  <channel site="gatotv.com" lang="es" xmltv_id="entretenimiento2" site_id="amc_colombia">Canal AMC (Colombia)</channel>
+  <!-- Film &amp; arts HD -->
+  <channel site="gatotv.com" lang="es" xmltv_id="entretenimiento3" site_id="film_and_arts">Canal Film &amp; Arts</channel>
+  <!-- AXN HD -->
+  <channel site="gatotv.com" lang="es" xmltv_id="entretenimiento4" site_id="axn_colombia">Canal AXN (Colombia)</channel>
+  <!-- LIFETIME -->
+  <channel site="gatotv.com" lang="es" xmltv_id="entretenimiento5" site_id="lifetime_colombia">Canal Lifetime (Colombia)</channel>
+  <!-- CARTOON NETWORK HD -->
+  <channel site="gatotv.com" lang="es" xmltv_id="infantil1" site_id="cartoon_network">Canal Cartoon Network</channel>
+  <!-- CINECANAL HD -->
+  <channel site="gatotv.com" lang="es" xmltv_id="cine1" site_id="cinecanal_colombia">Canal Cinecanal (Colombia)</channel>
+  <!-- CINEMAX HD -->
+  <channel site="gatotv.com" lang="es" xmltv_id="cine2" site_id="cinemax_colombia">Canal Cinemax (Colombia)</channel>
+  <!-- TLC -->
+  <channel site="gatotv.com" lang="es" xmltv_id="entretenimiento6" site_id="tlc_colombia">Canal TLC (Colombia)</channel>
+  <!-- DISCOVERY KIDS HD -->
+  <channel site="gatotv.com" lang="es" xmltv_id="infantil3" site_id="discovery_kids_colombia">Canal Discovery Kids (Colombia)</channel>
+  <!-- DISCOVERY THEATER HD -->
+  <channel site="gatotv.com" lang="es" xmltv_id="documentales1" site_id="discovery_theater_latinoamerica">Canal Discovery Theater (Latinoamérica)</channel>
+  <!-- DISCOVERY WORLD HD -->
+  <channel site="gatotv.com" lang="es" xmltv_id="documentales9" site_id="discovery_world_latinoamerica">Canal Discovery World Latinoamérica</channel>
+  <!-- DISNEY CHANNEL HD -->
+  <channel site="gatotv.com" lang="es" xmltv_id="infantil4" site_id="disney_channel_colombia">Canal Disney Channel (Colombia)</channel>
+  <!-- ESPN 2 HD -->
+  <channel site="gatotv.com" lang="es" xmltv_id="deportes1" site_id="espn_2_colombia">Canal ESPN 2 (Colombia)</channel>
+  <!-- ESPN 3 HD -->
+  <channel site="gatotv.com" lang="es" xmltv_id="deportes2" site_id="espn_3">Canal ESPN 3 Latinoamérica</channel>
+  <!-- ESPN 4 HD -->
+  <channel site="gatotv.com" lang="es" xmltv_id="deportes3" site_id="espn_4_colombia">Canal ESPN 4 (Colombia)</channel>
+  <!-- TNT SPORTS HD -->
+  <channel site="gatotv.com" lang="es" xmltv_id="deportes4" site_id="tnt_sports">Canal TNT Sports</channel>
+  <!-- ESPN HD -->
+  <channel site="gatotv.com" lang="es" xmltv_id="deportes5" site_id="espn_colombia">Canal ESPN (Colombia)</channel>
+  <!-- EL GOURMET HD -->
+  <channel site="gatotv.com" lang="es" xmltv_id="cocina2" site_id="elgourmet">Canal Elgourmet</channel>
+  <!-- ESPN 7 HD -->
+  <channel site="gatotv.com" lang="es" xmltv_id="deportes6" site_id="espn_7_colombia">Canal ESPN 7 (Colombia)</channel>
+  <!-- FX HD -->
+  <channel site="gatotv.com" lang="es" xmltv_id="cine27" site_id="fx_colombia">Canal FX (Colombia)</channel>
+  <!-- ESPN 6 HD -->
+  <channel site="gatotv.com" lang="es" xmltv_id="deportes7" site_id="espn_6_colombia">Canal ESPN 6 (Colombia)</channel>
+  <!-- HBO 2 HD -->
+  <channel site="gatotv.com" lang="es" xmltv_id="cine3" site_id="hbo_2_latinoamerica">Canal HBO 2 Latinoamérica</channel>
+  <!-- HBO HD -->
+  <channel site="gatotv.com" lang="es" xmltv_id="cine4" site_id="hbo_colombia">Canal HBO (Colombia)</channel>
+  <!-- HBO XTREME HD -->
+  <channel site="gatotv.com" lang="es" xmltv_id="cine5" site_id="hbo_xtreme">Canal HBO Xtreme</channel>
+  <!-- TRECE -->
+  <channel site="gatotv.com" lang="es" xmltv_id="Musica2" site_id="13_de_colombia">Canal 13 de Colombia (Trece)</channel>
+  <!-- HISTORY CHANNEL HD -->
+  <channel site="gatotv.com" lang="es" xmltv_id="documentales2" site_id="history_colombia">Canal History (Colombia)</channel>
+  <!-- DISCOVERY ID HD -->
+  <channel site="gatotv.com" lang="es" xmltv_id="documentales10" site_id="investigation_discovery_colombia">Canal Investigation Discovery (Colombia)</channel>
+  <!-- HOLA TV -->
+  <channel site="gatotv.com" lang="es" xmltv_id="entretenimiento12" site_id="hola_tv">Canal ¡HOLA! TV</channel>
+  <!-- DISCOVERY SCIENCE HD -->
+  <channel site="gatotv.com" lang="es" xmltv_id="documentales11" site_id="discovery_science_latinoamerica">Canal Discovery Science (Latinoamérica)</channel>
+  <!-- NAT GEO HD -->
+  <channel site="gatotv.com" lang="es" xmltv_id="documentales3" site_id="national_geographic_colombia">Canal National Geographic (Colombia)</channel>
+  <!-- NICK JR -->
+  <channel site="gatotv.com" lang="es" xmltv_id="infantil5" site_id="nick_jr">Canal Nick Jr.</channel>
+  <!-- ESPN 5 HD -->
+  <channel site="gatotv.com" lang="es" xmltv_id="deportes18" site_id="espn_5_colombia">Canal ESPN 5 (Colombia)</channel>
+  <!-- PASIONES HD -->
+  <channel site="gatotv.com" lang="es" xmltv_id="novelas1" site_id="pasiones_latinoamerica">Canal Pasiones (Latinoamérica)</channel>
+  <!-- RCN HD -->
+  <channel site="gatotv.com" lang="es" xmltv_id="Nacionales1" site_id="rcn_colombia">Canal RCN (Colombia)</channel>
+  <!-- STAR CHANNEL HD -->
+  <channel site="gatotv.com" lang="es" xmltv_id="cine25" site_id="star_channel_colombia">Canal Star Channel (Colombia)</channel>
+  <!-- STAR TVE HD -->
+  <channel site="gatotv.com" lang="es" xmltv_id="entretenimiento15" site_id="star_tve">Canal Star TVE</channel>
+  <!-- SONY HD -->
+  <channel site="gatotv.com" lang="es" xmltv_id="entretenimiento16" site_id="sony_colombia">Canal Sony Colombia</channel>
+  <!-- SPACE HD -->
+  <channel site="gatotv.com" lang="es" xmltv_id="cine8" site_id="space_colombia">Canal Space (Colombia)</channel>
+  <!-- STUDIO UNIVERSAL HD -->
+  <channel site="gatotv.com" lang="es" xmltv_id="cine9" site_id="studio_universal_colombia">Canal Studio Universal (Colombia)</channel>
+  <!-- SUN CHANNEL HD -->
+  <channel site="gatotv.com" lang="es" xmltv_id="entretenimiento17" site_id="sun_channel">Canal Sun Channel</channel>
+  <!-- TNT HD -->
+  <channel site="gatotv.com" lang="es" xmltv_id="cine10" site_id="tnt_colombia">Canal TNT (Colombia)</channel>
+  <!-- TYC SPORTS HD -->
+  <channel site="gatotv.com" lang="es" xmltv_id="deportes8" site_id="tyc_sports">Canal TyC Sports</channel>
+  <!-- TNT SERIES HD -->
+  <channel site="gatotv.com" lang="es" xmltv_id="entretenimiento7" site_id="tnt_series">Canal TNT Series</channel>
+  <!-- TELEMUNDO -->
+  <channel site="gatotv.com" lang="es" xmltv_id="entretenimiento18" site_id="telemundo_colombia">Canal Telemundo (Colombia)</channel>
+  <!-- SyFy -->
+  <channel site="gatotv.com" lang="es" xmltv_id="entretenimiento20" site_id="syfy_colombia">Canal Syfy (Colombia)</channel>
+  <!-- UNIVERSAL CHANNEL HD -->
+  <channel site="gatotv.com" lang="es" xmltv_id="entretenimiento21" site_id="universal_tv_colombia">Canal Universal TV (Colombia)</channel>
+  <!-- UNIVERSAL PREMIERE HD -->
+  <channel site="gatotv.com" lang="es" xmltv_id="cine12" site_id="universal_premiere">Canal Universal Premiere</channel>
+  <!-- ENLACE -->
+  <channel site="gatotv.com" lang="es" xmltv_id="Religioso1" site_id="enlace">Canal Enlace (TBN)</channel>
+  <!-- EWTN -->
+  <channel site="gatotv.com" lang="es" xmltv_id="Religioso2" site_id="ewtn_en_espanol">Canal EWTN en Español</channel>
+  <!-- ANIMAL PLANET HD -->
+  <channel site="gatotv.com" lang="es" xmltv_id="documentales7" site_id="animal_planet_colombia">Canal Animal Planet (Colombia)</channel>
+  <!-- CANAL 13 HD -->
+  <channel site="gatotv.com" lang="es" xmltv_id="entretenimiento22" site_id="13_de_colombia">Canal 13 de Colombia (Trece)</channel>
+  <!-- TELEISLAS -->
+  <channel site="gatotv.com" lang="es" xmltv_id="Regionales1" site_id="teleislas">Canal Teleislas</channel>
+  <!-- COMEDY CENTRAL HD -->
+  <channel site="gatotv.com" lang="es" xmltv_id="entretenimiento23" site_id="comedy_central_colombia">Canal Comedy Central (Colombia)</channel>
+  <!-- DHE HD -->
+  <channel site="gatotv.com" lang="es" xmltv_id="entretenimiento24" site_id="dhe">Canal DHE</channel>
+  <!-- DISCOVERY CHANNEL HD -->
+  <channel site="gatotv.com" lang="es" xmltv_id="documentales4" site_id="discovery_channel_colombia">Canal Discovery Channel (Colombia)</channel>
+  <!-- E! HD -->
+  <channel site="gatotv.com" lang="es" xmltv_id="entretenimiento26" site_id="e_entertainment_television_colombia">Canal E! Entertainment Television (Colombia)</channel>
+  <!-- GOLF CHANNEL HD -->
+  <channel site="gatotv.com" lang="es" xmltv_id="deportes12" site_id="m_golf">Canal Golf</channel>
+  <!-- CANAL INSTITUCIONAL -->
+  <channel site="gatotv.com" lang="es" xmltv_id="Regionales2" site_id="institucional_colombia">Canal Institucional (Colombia)</channel>
+  <!-- CNN ESPANOL -->
+  <channel site="gatotv.com" lang="es" xmltv_id="noticias1" site_id="cnn_en_espanol">Canal CNN en Español</channel>
+  <!-- GolTv HD -->
+  <channel site="gatotv.com" lang="es" xmltv_id="deportes14" site_id="goltv_latinoamerica">Canal GolTV Latinoamérica</channel>
+  <!-- GOLDEN PREMIERE HD -->
+  <channel site="gatotv.com" lang="es" xmltv_id="cine13" site_id="golden_premier">Canal Golden Premier</channel>
+  <!-- HISTORY 2 HD -->
+  <channel site="gatotv.com" lang="es" xmltv_id="documentales5" site_id="history_2_colombia">Canal History 2 (Colombia)</channel>
+  <!-- LAS ESTRELLAS HD -->
+  <channel site="gatotv.com" lang="es" xmltv_id="entretenimiento27" site_id="las_estrellas_colombia">Canal Las Estrellas (Colombia)</channel>
+  <!-- MTV HD -->
+  <channel site="gatotv.com" lang="es" xmltv_id="entretenimiento10" site_id="mtv_colombia">Canal MTV (Colombia)</channel>
+  <!-- NICK HD -->
+  <channel site="gatotv.com" lang="es" xmltv_id="infantil7" site_id="nickelodeon_colombia">Canal Nickelodeon (Colombia)</channel>
+  <!-- HBO SIGNATURE -->
+  <channel site="gatotv.com" lang="es" xmltv_id="cine28" site_id="hbo_signature_latinoamerica">Canal HBO Signature Latinoamérica</channel>
+  <!-- UNIVERSAL COMEDY HD -->
+  <channel site="gatotv.com" lang="es" xmltv_id="entretenimiento30" site_id="universal_comedy">Canal Universal Comedy</channel>
+  <!-- WARNER CHANNEL HD -->
+  <channel site="gatotv.com" lang="es" xmltv_id="cine14" site_id="warner_tv_colombia">Canal Warner TV (Colombia)</channel>
+  <!-- TNT NOVELAS HD -->
+  <channel site="gatotv.com" lang="es" xmltv_id="novelas2" site_id="tnt_novelas_colombia">Canal TNT Novelas (Colombia)</channel>
+  <!-- SONY MOVIES HD -->
+  <channel site="gatotv.com" lang="es" xmltv_id="cine29" site_id="sony_movies_colombia">Canal Sony Movies (Colombia)</channel>
+  <!-- CANAL 1 HD -->
+  <channel site="gatotv.com" lang="es" xmltv_id="Nacionales2" site_id="1_colombia">Canal 1 (Colombia)</channel>
+  <!-- CARACOL HD -->
+  <channel site="gatotv.com" lang="es" xmltv_id="Nacionales3" site_id="caracol_colombia">Canal Caracol (Colombia)</channel>
+  <!-- NTN 24 -->
+  <channel site="gatotv.com" lang="es" xmltv_id="noticias2" site_id="ntn24_nuestra_tele_noticias">Canal NTN24 (Nuestra Tele Noticias 24 Horas)</channel>
+  <!-- SENAL COLOMBIA HD -->
+  <channel site="gatotv.com" lang="es" xmltv_id="Nacionales5" site_id="senal_colombia">Canal Señal Colombia</channel>
+  <!-- TELEANTIOQUIA HD -->
+  <channel site="gatotv.com" lang="es" xmltv_id="Regionales8" site_id="teleantioquia">Canal Teleantioquia</channel>
+  <!-- TELECAFE -->
+  <channel site="gatotv.com" lang="es" xmltv_id="Regionales9" site_id="telecafe">Canal Telecafé</channel>
+  <!-- TELECARIBE -->
+  <channel site="gatotv.com" lang="es" xmltv_id="Regionales10" site_id="telecaribe">Canal Telecaribe</channel>
+  <!-- TELEPACIFICO -->
+  <channel site="gatotv.com" lang="es" xmltv_id="Regionales11" site_id="telepacifico">Canal Telepacífico</channel>
+  <!-- CABLE NOTICIAS -->
+  <channel site="gatotv.com" lang="es" xmltv_id="Regionales12" site_id="cablenoticias">Canal Cablenoticias</channel>
+  <!-- CANAL CAPITAL -->
+  <channel site="gatotv.com" lang="es" xmltv_id="Regionales13" site_id="capital_colombia">Canal Capital (Colombia)</channel>
+  <!-- CANAL TRO -->
+  <channel site="gatotv.com" lang="es" xmltv_id="Regionales14" site_id="tro">Canal Tro</channel>
+  <!-- CityTv -->
+  <channel site="gatotv.com" lang="es" xmltv_id="Regionales15" site_id="city_tv">Canal City TV</channel>
+  <!-- DISNEY JUNIOR -->
+  <channel site="gatotv.com" lang="es" xmltv_id="infantil8" site_id="disney_junior_colombia">Canal Disney Junior (Colombia)</channel>
+  <!-- HBO FAMILY HD -->
+  <channel site="gatotv.com" lang="es" xmltv_id="cine15" site_id="hbo_family_latinoamerica">Canal HBO Family Latinoamérica</channel>
+  <!-- DISCOVERY TURBO -->
+  <channel site="gatotv.com" lang="es" xmltv_id="documentales6" site_id="discovery_turbo_latinoamerica">Canal Discovery Turbo (Latinoamérica)</channel>
+  <!-- DE PELICULA -->
+  <channel site="gatotv.com" lang="es" xmltv_id="cine6" site_id="de_pelicula">Canal De Película</channel>
+  <!-- HBO PLUS HD -->
+  <channel site="gatotv.com" lang="es" xmltv_id="cine17" site_id="hbo_plus">Canal HBO Plus</channel>
+  <!-- UNIVERSAL CINEMA HD -->
+  <channel site="gatotv.com" lang="es" xmltv_id="cine18" site_id="universal_cinema">Canal Universal Cinema</channel>
+  <!-- UNIVERSAL PREMIERE HD -->
+  <channel site="gatotv.com" lang="es" xmltv_id="cine19" site_id="universal_premiere">Canal Universal Premiere</channel>
+  <!-- UNIVERSAL PREMIERE O HD -->
+  <channel site="gatotv.com" lang="es" xmltv_id="cine26" site_id="universal_premiere">Canal Universal Premiere</channel>
+  <!-- UNIVERSAL REALITY HD -->
+  <channel site="gatotv.com" lang="es" xmltv_id="entretenimiento31" site_id="universal_reality">Canal Universal Reality</channel>
+  <!-- UNIVISION HD -->
+  <channel site="gatotv.com" lang="es" xmltv_id="entretenimiento32" site_id="univision_colombia">Canal Univision (Colombia)</channel>
+  <!-- GOLDEN -->
+  <channel site="gatotv.com" lang="es" xmltv_id="cine20" site_id="golden_colombia">Canal Golden (Colombia)</channel>
+  <!-- HTV -->
+  <channel site="gatotv.com" lang="es" xmltv_id="Musica3" site_id="htv">Canal HTV</channel>
+  <!-- HBO POP HD -->
+  <channel site="gatotv.com" lang="es" xmltv_id="cine21" site_id="hbo_pop">Canal HBO Pop</channel>
+  <!-- HBO MUNDI HD -->
+  <channel site="gatotv.com" lang="es" xmltv_id="cine23" site_id="hbo_mundi">Canal HBO Mundi</channel>
+  <!-- GOLDEN EDGE HD -->
+  <channel site="gatotv.com" lang="es" xmltv_id="cine24" site_id="golden_edge">Canal Golden Edge</channel>
+  <!-- CARACOL HD2 -->
+  <channel site="gatotv.com" lang="es" xmltv_id="Nacionales4" site_id="caracol_colombia">Canal Caracol (Colombia)</channel>
+  <!-- RCN HD2 -->
+  <channel site="gatotv.com" lang="es" xmltv_id="Nacionales6" site_id="rcn_colombia">Canal RCN (Colombia)</channel>
+  <!-- TNT SERIES SD -->
+  <channel site="gatotv.com" lang="es" xmltv_id="entretenimiento33" site_id="tnt_series">Canal TNT Series</channel>
+  <!-- GOLDEN PREMIER 2 -->
+  <channel site="gatotv.com" lang="es" xmltv_id="cine30" site_id="golden_premier_2">Canal Golden Premier 2</channel>
+  <!-- DW ESPANOL -->
+  <channel site="gatotv.com" lang="es" xmltv_id="noticias3" site_id="dw_latinoamerica">Canal DW (Latinoamérica)</channel>
+  <!-- CARTOONITO -->
+  <channel site="gatotv.com" lang="es" xmltv_id="infantil9" site_id="cartoonito_colombia">Canal Cartoonito (Colombia)</channel>
+  <!-- TOONCAST -->
+  <channel site="gatotv.com" lang="es" xmltv_id="Anime4" site_id="tooncast">Canal Tooncast</channel>
 </channels>
