@@ -50,6 +50,12 @@ jobs:
             --maxConnections=5 \
             --output=../EPG/guia.xml
 
+      - name: Corregir el desfase horario de gatotv
+        # gatotv sirve horas distintas segun la IP que pregunta y el runner no cae
+        # siempre en la misma region, asi que el desfase se mide aqui en vez de
+        # dejarlo escrito. Si no se puede medir, el paso falla y no se publica nada.
+        run: python3 EPG/ajustar.py EPG/guia.xml EPG/canales.xml
+
       - name: Comprobar que sirve para algo
         run: |
           test -s EPG/guia.xml

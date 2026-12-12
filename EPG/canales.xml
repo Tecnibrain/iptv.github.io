@@ -122,4 +122,12 @@
   <channel site="siba.com.co" lang="es" xmltv_id="cine14" site_id="608">WARNER CHANNEL HD</channel>
   <channel site="siba.com.co" lang="es" xmltv_id="deportes9" site_id="828">WIN SPORTS HD</channel>
   <channel site="siba.com.co" lang="es" xmltv_id="deportes10" site_id="828">WIN SPORTS+ HD</channel>
+  <!--
+       Sondas para medir el desfase de gatotv: el MISMO canal (AMC) pedido a las dos
+       fuentes. siba da marcas de tiempo absolutas y sirve de referencia; comparando
+       una con otra, ajustar.py calcula cuanto hay que corregir gatotv en cada
+       ejecucion. Se borran de la guia final.
+  -->
+  <channel site="siba.com.co" lang="es" xmltv_id="sonda_siba" site_id="532">AMC</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="sonda_gatotv" site_id="amc_colombia">Canal AMC (Colombia)</channel>
 </channels>
