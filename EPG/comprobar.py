@@ -29,9 +29,16 @@ def main():
         return 1
     xml = gzip.open(GUIA, "rt", encoding="utf-8").read()
 
-    progs = re.findall(
-        r'<programme start="(\d{8})(\d{2})(\d{2})\d{2} -0500"[^>]*channel="([^"]+)">\s*'
+    crudos = re.findall(
+        r'<programme start="(\d{8})(\d{2})(\d{2})\d{2} ([+-]\d{4})"[^>]*channel="([^"]+)">\s*'
         r'<title[^>]*>([^<]*)</title>', xml)
+    progs = []
+    for ymd, hh, mm, desf, canal, titulo in crudos:
+        signo = -1 if desf[0] == "-" else 1
+        minutos = signo * (int(desf[1:3]) * 60 + int(desf[3:5]))
+        t_col = (int(hh) * 60 + int(mm)) - minutos + (-5 * 60)   # a hora de Colombia
+        t_col %= 24 * 60
+        progs.append((ymd, "%02d" % (t_col // 60), "%02d" % (t_col % 60), canal, titulo))
     print("programas: %d" % len(progs))
 
     aciertos, revisados = 0, 0

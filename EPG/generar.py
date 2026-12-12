@@ -1,10 +1,15 @@
 # -*- coding: utf-8 -*-
 """Arma la guia (XMLTV) raspando gatotv.com y la deja en EPG/guia.xml.gz.
 
-Se ejecuta desde Colombia a proposito: gatotv entrega los horarios segun la IP
-de quien pide, asi que desde aqui salen en hora de Colombia (-05:00) y no hay
-que adivinar ningun desfase. En los ejecutores de GitHub salia corrido tres
-horas, y siba.com.co, la otra fuente, solo responde a IPs colombianas.
+gatotv entrega la parrilla en la zona horaria de la IP que pide. Desde Colombia
+sale en -05:00; desde un ejecutor de GitHub que caiga en la costa oeste sale en
+-08:00, con todo corrido tres horas. Se vio en vivo: Noticias Caracol a las
+09:30 en vez de las 12:30.
+
+Por suerte la pagina dice en que zona esta: el reloj de arriba lleva un
+`utcOffset: -5` que el servidor escribe segun esa misma geolocalizacion. Se lee
+de cada pagina y se escribe tal cual en el XMLTV, asi que las horas quedan bien
+se ejecute donde se ejecute, y la app las pasa a la hora del televisor.
 
 Uso:  python -I EPG/generar.py [dias]
 Luego: gh release upload epg EPG/guia.xml.gz --clobber
@@ -17,6 +22,7 @@ RAIZ = os.path.dirname(os.path.abspath(__file__))
 CANALES = os.path.join(RAIZ, "canales.xml")
 SALIDA = os.path.join(RAIZ, "guia.xml.gz")
 COL = timezone(timedelta(hours=-5))          # Colombia, sin horario de verano
+POR_DEFECTO = COL                             # si la pagina no dijera su zona
 DIAS = int(sys.argv[1]) if len(sys.argv) > 1 else 3
 HILOS = 4                                     # suave: no queremos otro bloqueo
 AGENTE = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
@@ -45,13 +51,22 @@ def bajar(sid, dia):
     return None
 
 
-def filas(pagina, dia):
-    """Devuelve [(inicio, fin, titulo)] con fechas absolutas en hora de Colombia.
+def zona(pagina):
+    """La zona en la que esta escrita esta pagina, segun su propio reloj."""
+    m = re.search(r"utcOffset: *(-?\d+)", pagina)
+    if not m:
+        return POR_DEFECTO
+    return timezone(timedelta(hours=int(m.group(1))))
 
-    La tabla da solo HH:MM; el dia lo pone la URL. Un programa que termina antes
-    de empezar cruza la medianoche, asi que su fin cae al dia siguiente.
+
+def filas(pagina, dia):
+    """Devuelve [(inicio, fin, titulo)] con fechas absolutas.
+
+    La tabla da solo HH:MM, en la zona que la pagina declara; el dia lo pone la
+    URL. Un programa que termina antes de empezar cruza la medianoche, asi que
+    su fin cae al dia siguiente.
     """
-    base = datetime.strptime(dia, "%Y-%m-%d").replace(tzinfo=COL)
+    base = datetime.strptime(dia, "%Y-%m-%d").replace(tzinfo=zona(pagina))
     out = []
     for f in re.findall(r'<tr class="tbl_EPG_row[^"]*">(.*?)</tr>', pagina, re.S):
         horas = re.findall(r'<time datetime="(\d\d):(\d\d)"', f)
@@ -70,7 +85,8 @@ def filas(pagina, dia):
 
 
 def marca(d):
-    return d.astimezone(COL).strftime("%Y%m%d%H%M%S -0500")
+    """Fecha en formato XMLTV, conservando su propio desfase."""
+    return d.strftime("%Y%m%d%H%M%S %z")
 
 
 def uno(c):
