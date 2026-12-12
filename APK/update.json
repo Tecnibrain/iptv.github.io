@@ -1,7 +1,7 @@
 {
-  "versionCode": 142,
-  "versionName": "1.9.73",
+  "versionCode": 143,
+  "versionName": "1.9.74",
   "apkUrl": "https://github.com/Tecnibrain/iptv.github.io/releases/latest/download/app-debug.apk",
-  "changelog": "• Lista de canales con la piel nueva: titulo subrayado, botones de la barra con filo violeta, contadores en pildora y una raya entre categorias\n• Los iconos de las categorias se ven, ya no estan apagados\n• Barra de avance del programa con degradado",
+  "changelog": "🗓️ En la lista de canales, debajo del preview ahora sale qué está puesto y qué sigue, en vez de la categoría y el número de enlaces.\n📡 La guía de programación se actualiza sola dos veces al día.\n➕ Siete canales más con guía: Win Sports, Win+, Discovery H&H, Food Network, Love Nature, TELEVID y Adult Swim.",
   "mandatory": false
 }
