@@ -1,7 +1,7 @@
 {
-  "versionCode": 135,
-  "versionName": "1.9.66",
+  "versionCode": 136,
+  "versionName": "1.9.67",
   "apkUrl": "https://github.com/Tecnibrain/iptv.github.io/releases/latest/download/app-debug.apk",
-  "changelog": "• Ya se ve donde esta el foco en la pantalla principal: la tarjeta seleccionada lleva anillo violeta\n• La programacion aparece sobre el video, debajo del nombre del canal, sin abrir ningun panel\n• En los controles, cuanto le queda al programa y cual sigue",
+  "changelog": "• El foco de la pantalla principal se ve mucho mas: anillo claro y grueso con halo, y la tarjeta enfocada cambia de color de fondo",
   "mandatory": false
 }
