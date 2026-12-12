@@ -1,7 +1,7 @@
 {
-  "versionCode": 141,
-  "versionName": "1.9.72",
+  "versionCode": 142,
+  "versionName": "1.9.73",
   "apkUrl": "https://github.com/Tecnibrain/iptv.github.io/releases/latest/download/app-debug.apk",
-  "changelog": "• El aviso de \"buscando el mejor enlace\" pasa al lado derecho\n• La resolucion vuelve a la esquina de arriba, donde estaba",
+  "changelog": "• Lista de canales con la piel nueva: titulo subrayado, botones de la barra con filo violeta, contadores en pildora y una raya entre categorias\n• Los iconos de las categorias se ven, ya no estan apagados\n• Barra de avance del programa con degradado",
   "mandatory": false
 }
