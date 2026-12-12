@@ -1,0 +1,77 @@
+name: Guia EPG
+
+# Genera la guia de programacion de los canales de IPTVCAT y la publica como
+# fichero adjunto de la release "epg", que la app descarga.
+#
+# Por que un adjunto de release y no un fichero del repositorio: la guia pesa unos
+# cientos de kB y se regenera a diario; commitearla sumaria ~100 MB al año al
+# historial. El adjunto se sobrescribe y no deja rastro.
+
+on:
+  schedule:
+    # 06:10 y 18:10 UTC = 01:10 y 13:10 en Colombia. Dos veces al dia basta:
+    # la guia que se baja cubre dos dias.
+    - cron: '10 6,18 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: epg
+  cancel-in-progress: false
+
+jobs:
+  guia:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Traer el generador de iptv-org
+        run: git clone --depth 1 https://github.com/iptv-org/epg.git herramienta
+
+      - name: Instalar dependencias
+        working-directory: herramienta
+        run: npm install --no-audit --no-fund
+
+      - name: Generar la guia
+        working-directory: herramienta
+        # Se invoca el script directamente en vez de "npm run grab" para no pelearse
+        # con como npm pasa los argumentos.
+        run: |
+          node -r @swc-node/register scripts/commands/epg/grab.ts \
+            --channels=../EPG/canales.xml \
+            --days=2 \
+            --maxConnections=5 \
+            --output=../EPG/guia.xml
+
+      - name: Comprobar que sirve para algo
+        run: |
+          test -s EPG/guia.xml
+          CANALES=$(grep -c '<channel ' EPG/guia.xml || true)
+          PROGRAMAS=$(grep -c '<programme ' EPG/guia.xml || true)
+          echo "canales=$CANALES programas=$PROGRAMAS"
+          # Si una fuente cae y salen cuatro programas, es mejor dejar la guia
+          # anterior publicada que reemplazarla por una vacia.
+          if [ "$PROGRAMAS" -lt 500 ]; then
+            echo "::error::Solo $PROGRAMAS programas; no se publica."
+            exit 1
+          fi
+          gzip -9 -c EPG/guia.xml > EPG/guia.xml.gz
+          ls -l EPG/guia.xml EPG/guia.xml.gz
+
+      - name: Publicar
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          # La release existe desde la primera ejecucion; a partir de ahi solo se
+          # sobrescribe el adjunto.
+          gh release view epg >/dev/null 2>&1 || \
+            gh release create epg --title "Guia de programacion" \
+              --notes "Guia XMLTV de los canales de IPTVCAT. Se regenera dos veces al dia. El adjunto guia.xml.gz es el que descarga la app."
+          gh release upload epg EPG/guia.xml.gz --clobber
