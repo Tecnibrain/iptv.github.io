@@ -1,7 +1,7 @@
 {
-  "versionCode": 145,
-  "versionName": "1.9.76",
+  "versionCode": 146,
+  "versionName": "1.9.77",
   "apkUrl": "https://github.com/Tecnibrain/iptv.github.io/releases/latest/download/app-debug.apk",
-  "changelog": "🔄 El botón Actualizar del inicio ahora también baja la guía de programación, además de la lista de canales.\n🗓️ Debajo del preview sale qué está puesto y qué sigue, en vez de la categoría y los enlaces.\n➕ Con guía: TNT, Star Channel, Warner, HBO Plus, Win Sports, Win Sports+, AMC, NAT GEO, Sony, Studio Universal, Universal, Discovery H&H, Food Network, Love Nature, TELEVID, Adult Swim y Golf Channel.",
+  "changelog": "🎞️ Arreglado el tirón al cambiar de enlace: el reproductor anterior no soltaba el decodificador del televisor y el nuevo acababa yendo por software.\n🧠 Se borra lo que la app había 'aprendido' por culpa de ese fallo, que dejaba canales a tirones solo en algunos equipos.\n⚙️ En Ajustes › Reproducción hay un botón nuevo para olvidar los decodificadores aprendidos.",
   "mandatory": false
 }
