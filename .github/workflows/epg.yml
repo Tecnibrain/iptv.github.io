@@ -14,7 +14,10 @@ name: Guia EPG
 
 on:
   schedule:
-    - cron: '20 7,19 * * *'      # 02:20 y 14:20 en Colombia
+    # GitHub encola los cron de los repos publicos con baja prioridad y se salta
+    # ejecuciones: con 07:20 y 19:20 solo llegaba UNA al dia y con 3-4 h de retraso.
+    # Tres intentos en minuto no redondo para que al menos uno entre a buena hora.
+    - cron: '37 6,14,22 * * *'    # 01:37, 09:37 y 17:37 en Colombia
   workflow_dispatch:
 
 permissions:
