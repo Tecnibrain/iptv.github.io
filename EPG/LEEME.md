@@ -14,12 +14,13 @@ Colombia) y sobrescribe el adjunto.
 fuente, usando **nuestro propio tvg-id** como `xmltv_id`. Asi la app no tiene
 que adivinar por nombre: busca el tvg-id y ya.
 
-Hay dos fuentes, segun el atributo `site`:
+Hay tres fuentes, segun el atributo `site`:
 
 | fuente | canales | como |
 |---|---|---|
-| `gatotv.com` | 105 | raspando la tabla de la pagina del canal |
-| `tv.movistar.co` | 7 | API JSON de Telefonica, marcas de tiempo Unix |
+| `gatotv.com` | 93 | raspando la tabla de la pagina del canal |
+| `tv.movistar.co` | 16 | API JSON de Telefonica, marcas de tiempo Unix |
+| `directv.com.ar` | 1 | POST a GetProgramming; hay que pedir antes la pagina de la guia para la cookie de sesion, si no contesta vacio sin dar error. Horas en -03:00, declaradas asi en el XMLTV |
 
 De los 137 canales de la lista, 112 estan emparejados y unos 100 traen
 programacion de verdad (los demas la fuente los tiene vacios ese dia). Los 25
