@@ -91,7 +91,7 @@
   <!-- TELEMUNDO -->
   <channel site="gatotv.com" lang="es" xmltv_id="entretenimiento18" site_id="telemundo_colombia">Canal Telemundo (Colombia)</channel>
   <!-- SyFy -->
-  <channel site="gatotv.com" lang="es" xmltv_id="entretenimiento20" site_id="syfy_colombia">Canal Syfy (Colombia)</channel>
+  <channel site="directv.com.ar" lang="es" xmltv_id="entretenimiento20" site_id="1219#USAN">SyFy (hoy USA Network)</channel>
   <!-- UNIVERSAL CHANNEL HD -->
   <channel site="tv.movistar.co" lang="es" xmltv_id="entretenimiento21" site_id="lch2629">Universal TV</channel>
   <!-- UNIVERSAL PREMIERE HD -->

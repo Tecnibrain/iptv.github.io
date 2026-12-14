@@ -31,6 +31,7 @@ Uso:  python -I EPG/generar.py [dias]
 Luego: gh release upload epg EPG/guia.xml.gz --clobber
 """
 import re, html, gzip, json, sys, os, time, urllib.request, urllib.error
+import http.cookiejar
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 
@@ -155,6 +156,80 @@ def de_movistar(sid):
     return []
 
 
+ARG = timezone(timedelta(hours=-3))          # Argentina, sin horario de verano
+
+DIRECTV = "https://www.directv.com.ar/guia/ChannelDetail.aspx/GetProgramming"
+
+
+def de_directv(sid):
+    """Programacion de un canal de DirecTV Argentina.
+
+    Para los canales que ni gatotv ni Movistar Colombia publican. DirecTV da
+    las horas en hora argentina (-03:00) y el XMLTV las lleva asi declaradas,
+    que la app respeta el desfase de cada programa. Vale porque estas senales
+    son un unico feed para toda la region: el mismo programa empieza en el
+    mismo instante aqui y alli, solo cambia como se escribe la hora.
+
+    El sid es "numero#nombre", como lo publica el catalogo de iptv-org.
+    Hace falta pasar antes por la pagina de la guia para que de la cookie de
+    sesion; sin ella contesta una lista vacia sin dar error.
+    """
+    try:
+        num, nom = sid.split("#", 1)
+    except ValueError:
+        print("  sid de directv mal escrito: %s" % sid)
+        return []
+
+    tarro = http.cookiejar.CookieJar()
+    nav = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(tarro))
+    nav.addheaders = [("User-Agent", AGENTE), ("Accept-Language", "es-419,es;q=0.9")]
+    cab = {
+        "Content-Type": "application/json; charset=UTF-8",
+        "X-Requested-With": "XMLHttpRequest",
+        "Origin": "https://www.directv.com.ar",
+        "Accept": "*/*",
+        "Cookie": "PGCSS=16; PGLang=S; PGCulture=es-AR;",
+        "Referer": "https://www.directv.com.ar/guia/ChannelDetail.aspx?id=%s&name=%s" % (num, nom),
+    }
+    hoy = datetime.now(ARG).date()
+    progs = {}
+    ult = None
+    for intento in range(3):
+        try:
+            nav.open("https://www.directv.com.ar/guia/guia.aspx", timeout=40).read()
+            for i in range(DIAS):
+                dia = hoy + timedelta(days=i)
+                cuerpo = {"filterParameters": {
+                    "day": dia.day, "time": 0, "minute": 0, "month": dia.month,
+                    "year": dia.year, "offSetValue": 0, "homeScreenFilter": "",
+                    "filtersScreenFilters": [""], "isHd": "", "isChannelDetails": "Y",
+                    "channelNum": num, "channelName": nom}}
+                r = nav.open(urllib.request.Request(
+                    DIRECTV, data=json.dumps(cuerpo).encode(), headers=cab,
+                    method="POST"), timeout=40).read().decode("utf-8", "replace")
+                for canal in (json.loads(r).get("d") or []):
+                    for it in (canal.get("ProgramList") or []):
+                        tit = (it.get("title") or "").strip()
+                        ini, fin = it.get("startTimeString"), it.get("endTimeString")
+                        if not (tit and ini and fin):
+                            continue
+                        try:
+                            a = datetime.strptime(ini, "%m/%d/%Y %I:%M:%S %p").replace(tzinfo=ARG)
+                            b = datetime.strptime(fin, "%m/%d/%Y %I:%M:%S %p").replace(tzinfo=ARG)
+                        except ValueError:
+                            continue
+                        if b <= a:
+                            continue
+                        progs[(a, b)] = tit     # repetidos entre dias: uno solo
+                time.sleep(0.5)
+            return [(a, b, tit) for (a, b), tit in progs.items()]
+        except Exception as e:
+            ult = e
+            time.sleep(2.0 * (intento + 1))
+    print("  sin datos de directv %s: %s" % (sid, ult))
+    return []
+
+
 def de_gatotv(sid):
     """Los dias de un canal, todos de la misma zona.
 
@@ -190,7 +265,12 @@ def de_gatotv(sid):
 
 def uno(c):
     sitio, tid, sid, nombre = c
-    progs = de_movistar(sid) if sitio == "tv.movistar.co" else de_gatotv(sid)
+    if sitio == "tv.movistar.co":
+        progs = de_movistar(sid)
+    elif sitio == "directv.com.ar":
+        progs = de_directv(sid)
+    else:
+        progs = de_gatotv(sid)
     return tid, nombre, sorted(progs)
 
 
